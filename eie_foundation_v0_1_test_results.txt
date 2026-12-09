@@ -1,0 +1,9 @@
+INITIAL 575 {'events': 1, 'paths': 285, 'orientations': 4, 'counter': 5, 'plane': 177, 'roles': 14, 'slots': 3, 'splitters': 1, 'mergers': 9, 'products': 20, 'divisions': 20, 'tangents': 10, 'deadlocks': 5, 'approaches': 1, 'differences': 16, 'groups': 4, 'wanted': 0}
+RESTART 783 wanted events 6
+DETECTED payload Record fingerprint mismatch
+DETECTED hash Record fingerprint mismatch
+DETECTED truncation Rebuilt archive length differs
+DETECTED rehashed_payload Rebuilt record differs at ID 16
+DETECTED clock Clock reversal within session
+DETECTED rehashed_event Rebuilt record differs at ID 55
+ALL CHECKS PASSED

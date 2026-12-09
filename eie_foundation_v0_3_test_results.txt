@@ -1,0 +1,14 @@
+PASS 8191 exhaustive S/I routes against independent arithmetic oracle
+PASS 200 random 200-action routes
+PASS 4225 independent regroup cases
+PASS orientation-first invariant and no calculator event
+PASS observer invokes no primitive and cannot invent products for unreached targets
+PASS 4S = 1S1S1S1S0I = 1+1+1+1 = 1*4 = 2*2; same path; splitter and merger preserved
+PASS 22 initial observed product routes; zero on either side; operator earned after witness
+PASS 4S lock followed by 1S lock -> 5S; old path IDs and records preserved
+PASS 20 exhaustive bounded gap searches; all closures retained including coincident states
+PASS every recorded raw path indexed; alternate equal-state paths and stamps retained
+PASS wanted archive unresolved -> resolved at wider bound
+PASS max configured run: 13982 records, 2183 paths, 248 observed products, 0.206s
+PASS full deterministic replay, save/reload, stale-writer rejection, tamper rejection
+DONE; all assertions passed

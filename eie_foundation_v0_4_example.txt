@@ -1,0 +1,60 @@
+
+3,279 Z0 records | 2 events | 655 S/I paths
+254 oriented placements | 14 roles | 64 expression slots | 28 products
+Type a number for a readable lookup, NUMBER all for every raw record, or debug help.
+
+=== 0 | DISCOVERY ARCHIVE ===
+39 recorded S/I paths | 0+: 12, i0: 7, -0: 11, -i0: 9
+First arrival: #1 | Z0 | 2026-12-07 02:24:54.485980481Z
+Sections: paths 39, expressions 23, operands 10, slots 13, roles 23, tangents 3, divisions 18, deadlocks 5, approaches 1, differences 10, groups 1, notation 10, primitives 97
+Use who ID for original timestamps, evidence and full record. Lookup does not run discovery.
+
+=== 4 | DISCOVERY ARCHIVE ===
+16 recorded S/I paths | 0+: 6, i0: 4, -0: 3, -i0: 3
+First arrival: #63 | SSSS | 2026-12-07 02:24:54.487202057Z
+Sections: paths 16, expressions 13, operands 17, slots 3, roles 13, tangents 2, divisions 8, deadlocks 1, approaches 1, differences 10, groups 1, notation 10, primitives 26, visits 1, feedback 1
+
+EXPRESSIONS (13)
+  #2966 0+4 = 4 | result + operand | path #63 | records #2966, #2967
+  #2968 1+3 = 4 | result | path #63 | records #2968, #2969
+  #2970 2+2 = 4 | result | path #63 | records #2970, #2971
+  #2972 3+1 = 4 | result | path #63 | records #2972, #2973
+  #2974 4+0 = 4 | result + operand | path #63 | records #2974, #2975
+  #2976 1+1+1+1 = 4 | result | path #63 | records #2976
+  #2979 4 = 4 | result + operand | path #63 | records #2979
+  #3030 1*4 = 4 | result + operand | path #63 | records #3030, #3031
+  #3032 2*2 = 4 | result | path #63 | records #3032, #3033
+  #3034 4*1 = 4 | result + operand | path #63 | records #3034, #3035
+  #2977 Repeat witness: 1 repeated 4 times | path #63
+  #2978 Repeat witness: 2 repeated 2 times | path #63
+  #2980 Repeat witness: 4 repeated 1 times | path #63
+Use who ID for original timestamps, evidence and full record. Lookup does not run discovery.
+Legacy BFS queue: 65 | placement queue: 656 | paths awaiting enqueue: 0
+Next queued placement recipes (first 20): ['SSSSSSIIIS', 'SSSSSSIIII', 'SSSSSISSSS', 'SSSSSISSSI', 'SSSSSISSIS', 'SSSSSISSII', 'SSSSSISISS', 'SSSSSISISI', 'SSSSSISIIS', 'SSSSSISIII', 'SSSSSIISSS', 'SSSSSIISSI', 'SSSSSIISIS', 'SSSSSIISII', 'SSSSSIIISS', 'SSSSSIIISI', 'SSSSSIIIIS', 'SSSSSIIIII', 'SSSSISSSSS', 'SSSSISSSSI']
+Next legacy recipes: ['SSSSSI', 'SSSSIS', 'SSSSII', 'SSSISS', 'SSSISI', 'SSSIIS', 'SSSIII', 'SSISSS', 'SSISSI', 'SSISIS', 'SSISII', 'SSIISS', 'SSIISI', 'SSIIIS', 'SSIIII', 'SISSSS', 'SISSSI', 'SISSIS', 'SISSII', 'SISISS']
+
+NUMBER LOOKUP (read only)
+  0, 4, -2, i, 2+3i     readable recorded routes and associations
+  0 all / 4 all        ALL matching raw records; no output cap
+  debug help           technical lookup and provenance commands
+  0+, i0, -0, -i0       one exact oriented zero
+  4 summary / 4 paths / 4 expressions / 4 operands
+  0 slots / 0 roles / 0 tangents / 0 divisions / 0 deadlocks
+  0 approaches / 0 differences / 0 groups / 0 notation
+  0 wanted / 0 primitives / 0 visits / 0 feedback   individual sections
+  who ID                 full original record and timestamps
+  show FAMILY            raw archive records (advanced)
+  routes RECIPE          lookup existing recipe's numeric placement
+  slot                   list slot relationships
+  want                   list wanted requests and resolutions
+  status                 compact archive summary
+  help                   this guide
+DISCOVERY (writes new records)
+  run / explore [extent budget]  placement-driven exploration; e.g. run 6 16
+  run EXTENT BUDGET DEPTH       legacy batch exploration (old syntax)
+      e.g. run 4 64 7 fills legacy division/group/slot libraries
+  slot LEFT RIGHT [depth]    S/I recipes, Z = empty; e.g. slot SS I
+  want NUMBER or RECIPE     record an explicit request if not found
+INTEGRITY
+  replay | save | receipt | verify-receipt PATH | quit
+

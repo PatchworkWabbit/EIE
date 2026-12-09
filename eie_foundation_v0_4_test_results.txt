@@ -1,0 +1,8 @@
+PASS original 3081-record v0.3 history replays without changes
+PASS 0 all printed 384 complete raw records; 39 zero paths and 97 directly matching primitive executions; no truncation
+PASS number lookup, exact oriented zero, debug commands and provenance are read-only; isolated check passes
+PASS old archive untouched; new archive 3279 records, 655 paths, 16 visits; at most one primitive per visit; replay passed
+PASS CLI full lookup, debug and help commands
+PASS previously unresolved slot closed by existing path evidence #533; original blocked record retained; replay passed
+PASS legacy batch command retains all original discovery families and replays after new placement events
+DONE: all regression assertions passed

@@ -1,0 +1,16 @@
+PASS exhaustive S/I paths: 8191
+PASS random 200-action walks: 200
+PASS 100 random bounded slot searches vs independent shortest-path oracle
+PASS 4225 split/regroup cases incl zero divisors
+PASS max configured run: 3907 records, 0.074 s
+PASS 272 stored product results
+OBS lower extent leaves counter maximum: 16
+PASS large replay: 3913 records, 0.076 s
+FAIL orientation-first invariant: fresh slot allows nonzero before orientation records: 0
+FAIL multiply role is recognition only: role not consulted by product-generation method; no macro execution API
+FAIL gap begins at left state, not independent Z0, despite gap_initial label
+FAIL zero-left products absent: True
+LIMIT replay accepts rehashed wall timestamp change
+LIMIT complete-event rollback accepted (old valid prefix indistinguishable without external head)
+FAIL stale writer can overwrite newer verified archive: 758 -> 575
+DONE

@@ -1,0 +1,12 @@
+PASS 8191 exhaustive S/I paths against independent complex oracle
+PASS 200 random 200-action paths
+PASS fresh 128 work ticks: 3923 records, 89 paths, 6 cycles, 0.251s
+RELATIONS {'addition': 831, 'approach': 4, 'cancellation': 1, 'deadlock': 16, 'difference': 24, 'division': 320, 'group': 60, 'inverse_split': 632, 'multiplication': 432, 'remainder': 88, 'repeat': 56, 'slot': 33, 'subtraction': 720, 'tangent': 82}
+PASS literal continuous four-I backbone; counter promotion after prior cycle; four independent rays per magnitude; oriented operands remain distinct
+PASS all 64 ordered products of signed/imaginary units and twos; zero on both sides
+PASS ray recognition and number/debug lookup require no new primitive executions
+PASS NUMBER all includes matching new result, operand, remainder and approach records
+PASS fresh deterministic replay
+PASS 128 ticks equal two 64-tick slices in paths, relation counts and cursors
+PASS v0.4 migration, immutable 3279-record prefix, reload, continued discovery and stale-write rejection
+DONE: all assertions passed

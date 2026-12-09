@@ -1,0 +1,15 @@
+PASS 8191 exhaustive S/I paths
+PASS 200 random 200-action walks
+PASS orientation-first invariant on fresh slot; unearned macro rejected
+PASS 100 independent zero-root slot searches vs shortest-path oracle
+PASS 4225 split/regroup cases including zero divisors
+PASS max configured run: 9051 records, 0.146 s
+PASS 289 product results incl both zero operands; earned macro dependencies
+PASS reusable addition, subtraction and multiplication commands
+PASS all 392 intercepted kernel invocations individually stamped in order
+PASS wanted resolution, 00404 splitter/mergers, tangents, deadlocks, approaches, differences, groups
+PASS full deterministic replay (9051 max-run records), 0.328 s total
+PASS stale writer, divergent branch, disk rollback, lock contention, rehashed discovery tamper and checkpoint mismatch rejected
+LIMIT: jointly replacing archive and local receipt remains undetectable without independently retained receipt. Clock authenticity not proven.
+LIMIT: macro interpreter and recognition conditions supplied; macros compress recipes, not primitive work.
+DONE
