@@ -1,0 +1,13 @@
+PASS 8191 exhaustive S/I paths against independent numeric oracle (test only)
+PASS unchanged pre-activation structural history: 3924 records
+PASS old archive copied, original byte-identical, old IDs/stamps/hashes preserved; active state reloads
+PASS unassociated vs numeric zero, bind/release/rebind across value and role, type rejection, occupied-slot rejection, active binding survives reload
+PASS verified generic return of multiplication record and referenced root paths
+PASS genuinely unresolved application persisted across save/reload and resumed identically
+PASS 44 exact-anchor slots received multiple distinct numerical candidates (not just orientations)
+PASS 241 actual returned-recipe applications; 63 produced a path first recorded after slot opening
+PASS 174 paths and 5453 relations checked against independent oracle; all typed references point backward
+PASS full active deterministic replay
+PASS Stage 1 recovery reconstructed 20 missing active-Z0 structural records from shuffled storage
+FINAL 10461 records; 771 slots; 970 bindings; 970 releases; 108 returned paths; relation backlog 5190
+DONE all assertions passed

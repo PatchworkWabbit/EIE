@@ -1,0 +1,13 @@
+PASS autonomous shapes, inherited visits, slot applications, literal inverse and changed path joins, no mixed product shortcut
+AUTONOMOUS {"enabled": true, "earned_executable": ["full_turn", "add", "subtract", "group", "slot_relation", "multiply", "split", "merge", "divide", "remainder", "difference"], "observation_only": ["negative", "limit_candidate", "plane", "variable"], "applications": 50, "typed_values": 10, "pending_context": null, "schedule": "one role work tick per eight ordinary ticks, or explicit work; supplied quota, no target", "expression_enabled": true, "expression_contexts": 41, "expression_visits": 144, "expression_cycles": 1, "nested_role_links": 29, "unresolved_product_pairs": 0, "mixed_product_policy": "independent product witness only, in all modes; no multiplication recipe generator", "expression_schedule": "one local tick per eight ordinary ticks; explicit work available", "shape_enabled": true, "earned_shapes": 29, "expandable_slots": 70, "inverse_merges": 29, "substitution_merges": 22, "shape_trials": 112, "exact_composite_witnesses": 342, "shape_applications": 95, "composite_reuses": 0, "shape_policy": "witnessed expansion and inverse merge; no generic multiplication or law inference"}
+AUTONOMOUS_RECORDS 8856
+SLOT_APPLICATIONS {"completed": 9, "existing witnessed application": 75, "unresolved": 11}
+PASS earned five-I expansion produces five independent slots and restores exact oriented-zero path
+PASS roles and path operands occupy earned slots; unused slots stay blank; addition executes
+PASS mixed path split and changed bindings produce a different verified merged path
+PASS mixed multiplication remains unresolved
+PASS exact two-step composite occupies role slot and returns witnessed outputs
+PASS strict Stage 6 archive imports without rewriting historical prefix
+PASS archive replay and deterministic continuation; active association not overwritten
+PASS both witness databases preserve split record and character timestamp imprint
+DONE all assertions passed

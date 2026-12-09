@@ -1,0 +1,9 @@
+PASS prior archive replays and historical prefix is unchanged
+PASS mixed product remains unresolved and inherits local exploration; hand-written multiplication never invoked
+PASS existing i*i=-1 witness reused
+PASS autonomous contextual role feedback and full local I cycles; S/I replay of every local visit
+PASS save/load deterministic continuation, original archive unchanged
+PASS expression visit in independent timestamp witness store
+AUTONOMOUS {"enabled": true, "earned_executable": ["full_turn", "add", "subtract", "group", "slot_relation", "multiply", "split", "merge", "divide", "remainder", "difference"], "observation_only": ["negative", "limit_candidate", "plane", "variable"], "applications": 59, "typed_values": 13, "pending_context": null, "schedule": "one role work tick per eight ordinary ticks, or explicit work; supplied quota, no target", "expression_enabled": true, "expression_contexts": 146, "expression_visits": 531, "expression_cycles": 49, "nested_role_links": 25, "unresolved_product_pairs": 0, "mixed_product_policy": "independent witness only when expression enabled", "expression_schedule": "one local tick per eight ordinary ticks; explicit work available"}
+PATHS 134 RECORDS 10243
+DONE all assertions passed

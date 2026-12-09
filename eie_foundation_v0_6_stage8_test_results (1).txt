@@ -1,0 +1,17 @@
+PASS fresh autonomous run; no supplied role recipe; all expansions have witnesses; observed merges insert no turns
+AUTONOMOUS_RECORDS 16877
+AUTONOMOUS_PATHS 256
+AUTONOMOUS_CYCLES 13
+AUTONOMOUS_STATUS {"applications": 23, "composite_reuses": 0, "earned_executable": [], "earned_shapes": 40, "enabled": true, "exact_composite_witnesses": 0, "expandable_slots": 167, "expression_contexts": 69, "expression_cycles": 0, "expression_enabled": true, "expression_schedule": "one local tick per eight ordinary ticks; explicit work available", "expression_visits": 32, "inverse_merges": 40, "mixed_product_policy": "independent product witness only, in all modes; no multiplication recipe generator", "nested_role_links": 0, "observation_only": ["negative", "limit_candidate", "plane", "variable"], "pending_context": null, "pending_literal_joins": 0, "pending_role_trials": 0, "role_policy": "exact existing witnesses only; no supplied role recipe active", "schedule": "one role work tick per eight ordinary ticks, or explicit work; supplied quota, no target", "shape_applications": 0, "shape_enabled": true, "shape_policy": "orientation-linked full-capacity association trials; observed literal joins; exact role witnesses only", "shape_trials": 38, "substitution_merges": 2, "typed_values": 0, "unresolved_product_pairs": 0, "witness_reusable_roles": ["add", "difference", "divide", "group", "multiply", "remainder", "slot_relation", "subtract"]}
+ELEVEN {"counter": 9188, "expansion": 9189, "shape": 9202, "slots": [9191, 9192, 9193, 9194, 9195, 9196, 9197, 9198, 9199, 9200, 9201]}
+PASS eleven slots earned autonomously after counter and expansion; no fixed arity allocation
+PASS four I associations return exactly IIII and oriented zero, not thirteen turns
+PASS unseen literal merger persists unresolved; no forced walk
+PASS pending join completed when ordinary exploration reached ISSII
+PASS earned directional multiplication is reused through ZN without interpreter
+PASS eleven-slot association accepts ten operands, stays unresolved without witness
+PASS mixed product remains unresolved; no distributed multiplication helper
+PERSISTENCE_RECORDS 6272
+PASS bounded archive save/reload, exact timestamp witnesses, pending queues and deterministic continuation
+PASS original Stage 7 source unchanged
+DONE; structural tests passed; not a proof of independently emerged distributivity

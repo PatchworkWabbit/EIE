@@ -1,0 +1,13 @@
+PASS 8191 exhaustive primitive walks against independent oracle (test-only arithmetic)
+PASS 1998 original Stage 2 records unchanged; legacy binding released; no new legacy slots
+PASS 91 natural ZN identities; four rays, four oriented zeros and mixed coordinates
+PASS direct natural identity, two independent descendants, inherited parent, numeric zero versus blank, history retained after rebind
+PASS generic return reused existing root plane without allocating a contextual identity
+PASS 120 contextual ZN S/I applications; 25 new recorded paths; five clock fields derived from evidence
+PASS 190 paths and 7588 relations independently checked; all typed references backward
+PASS save/reload retains active bindings and all five clocks; deterministic continuation; original archive byte-identical
+PASS 20 missing ZN/binding structures rebuilt from shuffled survivors and complete events; original missing physical stamps not recovered
+FINAL 11733 records; 91 natural identities; 410 descendants; 149 legacy slots
+PASS fresh custom archive CLI startup
+BENCHMARK stage2 6940 records 4027778 bytes; stage3 6931 records 4017667 bytes; compact JSON, no file metadata
+DONE all assertions passed

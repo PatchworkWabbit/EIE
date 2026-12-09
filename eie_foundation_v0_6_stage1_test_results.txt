@@ -1,0 +1,6 @@
+PASS deterministic replay: 3924 records
+PASS read-only Z0 reconstruction: multiplication record 156 3 verified paths
+PASS reconstructed 20 missing structural records from shuffled surviving records; no invented timestamps
+PASS rejected missing event
+PASS rejected corrupted survivor
+PASS no changes to live records
