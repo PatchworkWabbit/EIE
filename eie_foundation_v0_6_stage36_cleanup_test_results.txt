@@ -1,0 +1,17 @@
+PASS archive schema, default filename, emergence rules unchanged
+PASS identical records and retained state at 8 ticks: 5989 records, 7 paths, 0 master cycles
+PASS identical records and retained state at 16 ticks: 18454 records, 9 paths, 0 master cycles
+PASS identical records and retained state at 24 ticks: 20113 records, 12 paths, 1 master cycles
+PASS identical records and retained state at 32 ticks: 25074 records, 16 paths, 1 master cycles
+PASS identical records and retained state at 40 ticks: 32100 records, 20 paths, 2 master cycles
+PASS identical records and retained state at 48 ticks: 37974 records, 24 paths, 2 master cycles
+PASS identical records and retained state at 56 ticks: 40551 records, 29 paths, 3 master cycles
+PASS identical records and retained state at 64 ticks: 50591 records, 35 paths, 3 master cycles
+Returned resources: 13333 addressable local sheets: 38158 learned route roles: 15 ordinary explorer starts: 20 route reuses from ordinary starts: 20
+PASS original character/route audit
+PASS load Stage 35 physical archive: 18426 stamped records
+PASS same-file continuation, catchup, forward and backward replay: 22551 stamped records
+Returned resources: 6007 addressable local sheets: 17026 learned route roles: 3 ordinary explorer starts: 7 route reuses from ordinary starts: 7
+PASS character recall, reciprocal map, returned resources and route roles after reload
+PASS original source unchanged
+LIMIT: bounded regression, not a universal emergence or performance test. No changes to recognition, exploration or execution policies.

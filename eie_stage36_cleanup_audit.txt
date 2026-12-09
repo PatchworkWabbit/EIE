@@ -1,0 +1,48 @@
+Stage 36 cleanup audit
+Source SHA256: 68e088511813e0f93044f5ac12556c81924894a097a05a209734896769849ed9
+Original source lines: 5476
+Clean source lines: 5350
+Original bytes: 339840
+Clean bytes: 334288
+
+Shadowed method: _shape_source (Stage 35 lines 2396–2402)
+Shadowed method: _shape_trial (Stage 35 lines 2408–2423)
+Shadowed method: _nested_tick (Stage 35 lines 2434–2449)
+Shadowed method: _nested_tick (Stage 35 lines 3243–3262)
+Uncalled private method: _role_value (lines 1766–1772)
+Uncalled private method: _next_pair (lines 2105–2106)
+Uncalled private method: _role_recipe (lines 2250–2251)
+Shadowed global function: compact_status (lines 783–786)
+Unused state initialization: path_expanded (line 78)
+Unused state initialization: ordered_compress_cursor (line 814)
+Unused state initialization: pair_shell (line 819)
+Unused state initialization: pair_offset (line 820)
+Unused state initialization: completed_pairs (line 822)
+Unused state initialization: pending_splits (line 823)
+Unused state initialization: pending_additions (line 824)
+Unused state initialization: relation_products (line 825)
+Unused state initialization: add_witnesses (line 826)
+Unused state initialization: subtraction_waiting (line 827)
+Unused state initialization: subtraction_role_waiting (line 828)
+Unused state initialization: ordered_groups (line 830)
+Unused state initialization: ordered_approach (line 831)
+Unused state initialization: zero_apply_active (line 1162)
+Unused state initialization: role_cursor (line 1755)
+Unused state initialization: role_positions (line 1756)
+Unused state initialization: role_rel_cursors (line 1757)
+Unused state initialization: role_seen (line 1758)
+Unused state initialization: role_symbols (line 1761)
+Unused state initialization: role_groups (line 1762)
+Unused state initialization: role_value_seen (line 1763)
+Unused state initialization: role_seed_cursor (line 1764)
+Unused state initialization: expression_retry_cursor (line 1856)
+Unused state initialization: expression_retry_turn (line 1857)
+Unused state initialization: address_visits (line 1970)
+Unused state initialization: address_successor (line 1970)
+Unused state initialization: address_first (line 1970)
+Unused state initialization: address_last (line 1970)
+Unused state initialization: address_first (line 2391)
+Unused state initialization: address_last (line 2391)
+Unused state initialization: workspace_role_pairs (line 4465)
+
+Retained all active method implementations, all super() dependencies, historical event replay, public commands, archive format and path. No unused imports found. No mathematical or exploration changes. Private removed methods and unused state attributes are no longer accessible to external callers.

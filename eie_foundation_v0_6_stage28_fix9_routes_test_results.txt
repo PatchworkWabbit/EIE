@@ -1,0 +1,19 @@
+BASELINE128 {"records": 39194, "paths": 82, "cycles": 6, "live": 20, "self_runs": 20, "distinct": 0, "distinct_both_lifecycle_roles": 0, "routes": {}, "mixed_routes": 0, "open_slots_distinct": 0, "open_slots_multiple_lifecycle_roles": 0, "live_witness_multi_reductions": 0, "pending_routes": 0, "walker_pending": 525}
+UPGRADE128 {"records": 41912, "paths": 82, "cycles": 6, "live": 45, "self_runs": 6, "distinct": 39, "distinct_both_lifecycle_roles": 6, "routes": {"anchored-pair": 89, "open-slots": 6}, "mixed_routes": 41, "open_slots_distinct": 0, "open_slots_multiple_lifecycle_roles": 0, "live_witness_multi_reductions": 0, "pending_routes": 1551, "walker_pending": 647}
+PASS Matched 128 ticks; master state map and frontier unchanged, inherited walker active, no manual targets
+PASS All routes audited against actual I/S ancestry, role and slot changes, earned capacity, and Z0 return
+PASS Actual new binding/return/release effects and mirrors, not historical result retrieval
+PASS Full deterministic replay of stamped 128-tick archive
+UPGRADE256 {"records": 153513, "paths": 176, "cycles": 13, "live": 166, "self_runs": 12, "distinct": 154, "distinct_both_lifecycle_roles": 20, "routes": {"anchored-pair": 343, "open-slots": 115}, "mixed_routes": 350, "open_slots_distinct": 60, "open_slots_multiple_lifecycle_roles": 0, "live_witness_multi_reductions": 16, "pending_routes": 3833, "walker_pending": 3211}
+PASS All routes audited against actual I/S ancestry, role and slot changes, earned capacity, and Z0 return
+PASS Actual new binding/return/release effects and mirrors, not historical result retrieval
+ROUTE 5447 IS roles [527, 534, 534] slots [70, 70, 71] config [527, 534]
+ROUTE 40175 SI roles [527, 527, 534] slots [70, 71, 71] config [527, 534]
+ROUTE 48997 ISI roles [527, 534, 534, 547] slots [70, 70, 71, 71] config [527, 547]
+OPEN 51201 IIIISIIIIS [553, 587, 587]
+CROSS 2024 role 527 source 534 effects [2020, 2021, 2022]
+PASS Longer autonomous run generated distinct multi-slot configurations and nested reductions backed by live witnesses
+PASS Manual catchup leaves master frontier and paths unchanged
+PASS Bounded save/load, reciprocal route imprints and deterministic continuation
+PASS Stage 27 unchanged
+LIMITS: User-authorised role/slot addressing, not a learned law. Pending route queue uses archive arrival order. Pair routes retain self configurations. Different paths may reuse a prior live witness. Open-slot branches are not yet arbitrary live heterogeneous function chains. Live dispatch remains association-return-release. Original walker, master scheduler and ray observer remain active. Fresh archive required; persistence bounded.

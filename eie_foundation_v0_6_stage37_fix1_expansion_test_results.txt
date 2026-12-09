@@ -1,0 +1,8 @@
+PASS exact Stage 35 historical prefix: 5989 stamped records
+PASS same-file save, replay and reconstruction: 18455 records; 4929 eligible discoveries
+PASS deterministic continuation after reload
+PASS availability at original emit before explicit return: 6607 observations in 48 families
+32-tick structural run: 25075 records; 6648 eligible discoveries; 16 paths; 1 cycles
+PASS matched master S/I state map and cycle count
+PASS Stage 35 source unchanged: 68e088511813e0f93044f5ac12556c81924894a097a05a209734896769849ed9
+LIMIT: explicit returns for records without natural returns still use inherited end-of-command sweep; availability precedes it. No claim of universal execution or recognition.

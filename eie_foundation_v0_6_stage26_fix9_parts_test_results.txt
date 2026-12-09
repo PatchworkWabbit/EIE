@@ -1,0 +1,17 @@
+PASS 128 ordinary ticks, unchanged master states and cycle recipes; no manual targets
+RESULT {"records": 37097, "paths": 82, "cycles": 6, "core_functions": 53, "core_patterns": 356, "core_typed_witnesses": 1834, "core_returns_pending": 0, "core_expression_applications": 38, "core_fragments": 1874, "core_splits": 310, "core_merges": 310, "core_part_splits_pending": 0, "core_part_expression_applications": 4, "fragment_roles": 108, "fragment_witnesses": 1363, "fragment_applications": 26, "fragment_applications_by_kind": {"fragment:primitive-transition": 2, "fragment:association": 7, "fragment:return": 2, "fragment:release": 2, "fragment:operation:split": 5, "fragment:orientation_visit": 2, "fragment:literal inverse of witnessed split": 2, "fragment:local_orientation:": 2, "fragment:observed literal action join; no inserted turns or mathematical equivalence claimed": 2}, "split_kinds": {"association-return-release": 288, "operation:counter allowance": 22}, "split_merge_applications": {"core_splits": 2, "core_merges": 2}, "relations": {"slot": 33, "tangent": 75, "difference": 24, "addition": 108, "repeat": 56, "group": 60, "cancellation": 2}}
+PASS Split parts are ordered original events; earned slots, exact inverse merge and per-part returns verified
+SHARED_ACTION_ROLES {520: ['I', 'S']}
+PASS Same learned structural role indexes both S and I transition witnesses without equating outcomes
+PART_APPLICATION {"application": 7248, "witness": 768, "family": "core_splits", "inputs": [524], "outputs": [73, 74, 75]}
+PART_APPLICATION {"application": 7746, "witness": 781, "family": "core_merges", "inputs": [73, 74, 75], "outputs": [524]}
+PART_APPLICATION {"application": 26451, "witness": 3039, "family": "core_splits", "inputs": [2870], "outputs": [4, 8]}
+PART_APPLICATION {"application": 26847, "witness": 3049, "family": "core_merges", "inputs": [4, 8], "outputs": [2870]}
+PASS Autonomous splitter/merger expression reuse with independently recorded witnesses
+PASS Full deterministic replay of stamped autonomous archive
+OBSERVER_DISABLED_64 {"records": 12094, "paths": 35, "cycles": 3, "core_functions": 47, "core_patterns": 190, "core_typed_witnesses": 583, "core_returns_pending": 0, "core_expression_applications": 5, "core_fragments": 669, "core_splits": 104, "core_merges": 104, "core_part_splits_pending": 0, "core_part_expression_applications": 2, "fragment_roles": 60, "fragment_witnesses": 461, "fragment_applications": 5, "fragment_applications_by_kind": {"fragment:primitive-transition": 2, "fragment:association": 2, "fragment:return": 1}, "split_kinds": {"association-return-release": 96, "operation:counter allowance": 8}, "split_merge_applications": {"core_splits": 1, "core_merges": 1}, "relations": {"slot": 16, "tangent": 31}}
+PASS Operational parts survive observer removal; mathematical observer still not replaced
+PASS Manual catch-up preserves frontier and paths
+PASS Bounded physical save/load, stamps, master history, reciprocal imprints and continuation
+PASS Stage 25 unchanged
+LIMITS: Supplied adapters expose recorded event boundaries, not arbitrary Python source fragments. Split/merge recall existing observations. Component roles use existing typed recognition and exact witness recall, not unseen-input execution. Shared primitive structure does not equate I and S. Single-event operations remain opaque below recorded granularity. First split/merge per activity seeds role work; later instances indexed. No new scheduling lane; fresh archive required. Observer replacement outstanding.

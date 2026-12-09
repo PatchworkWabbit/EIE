@@ -1,0 +1,13 @@
+PASS Matched 128 ordinary ticks, identical master states and cycle recipes, no manual targets
+PASS Original typed signatures, distinct associations, Z0 returns, roles and versioned core descriptions verified
+PASS Later distinct typed instances indexed; unsupported equivalences rejected
+EXAMPLE {"application": 5182, "pattern": 1285, "witness": 1342, "source": 1056, "source_family": "recursive_expressions", "original_context": 1055, "original_events": [1057, 1058, 1059], "recall_context": 5178}
+PASS Autonomous non-path recall into separate ZN through earned expression slots
+UPGRADE {"records": 27699, "paths": 82, "cycles": 6, "core_functions": 36, "core_patterns": 155, "core_typed_witnesses": 559, "core_returns_pending": 0, "core_expression_applications": 29, "observations": 2170, "structure_roles": 155, "applications_by_kind": {"association-return-release": 4, "return:recursive witnessed expression return": 2, "return:witnessed pattern return": 2, "association_advance": 17, "operation:counter allowance": 4}, "lifecycle_patterns": 12, "lifecycle_witnesses": 232, "relations": {"slot": 33, "tangent": 75, "difference": 24, "addition": 108, "repeat": 56, "group": 60, "cancellation": 2}}
+PASS Full deterministic replay of stamped autonomous archive
+OBSERVER_DISABLED {"records": 25260, "paths": 82, "cycles": 6, "core_functions": 35, "core_patterns": 154, "core_typed_witnesses": 509, "core_returns_pending": 0, "core_expression_applications": 30, "observations": 2098, "structure_roles": 154, "applications_by_kind": {"association-return-release": 6, "return:recursive witnessed expression return": 2, "return:witnessed pattern return": 2, "association_advance": 16, "operation:counter allowance": 4}, "lifecycle_patterns": 12, "lifecycle_witnesses": 222, "relations": {"slot": 33, "tangent": 75, "cancellation": 2}}
+PASS Core learning survives observer removal; observer still required for ray mathematical recognition
+PASS Manual catch-up preserves frontier and paths
+PASS Bounded physical save/load, original stamps, master history, reciprocal imprints and continuation
+PASS Stage 24 unchanged
+LIMITS: Supplied typed alias recognition and trace adapters, not learned source code. Roles match across IDs of the same types. Initial two instances seed expression work; later distinct exact instances are indexed. Exact recall returns an existing record without re-executing its original host function. Empty outputs and role-valued operands are evidence only. No source rewriting or observer replacement. Fresh archive required; bounded persistence.

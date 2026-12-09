@@ -1,0 +1,17 @@
+Before activation: 5952 records; 10556 missing explicit relationships; 18290 directed map edges
+PASS 16655 explicit return/source relationships available in existing search index and reciprocal exploration map
+PASS direct returns: 1601 / 1601 eligible records; 7 paths; 43 roles
+PASS all prior records, identities, timestamps, map edges, roles and paths unchanged; only activation record appended
+PASS existing debug links exposes restored walker relationship 5 4
+PASS same-file save/replay, identical map 39402 directed edges
+PASS 33708 explicit return/source relationships available in existing search index and reciprocal exploration map
+PASS direct returns: 2969 / 2969 eligible records; 8 paths; 80 roles
+PASS autonomous continuation: 5953 -> 11102 records; 8 paths; original master frontier matches baseline
+Existing pattern observation records: 347 ; core observations: 377 ; shape applications: 3
+Exact-witness index entries: 279 ; unscanned records: 3964
+PASS 20817 reciprocal return/participant pairs; 11102 complete stamped records in both stores
+PASS continued archive replay and existing reciprocal character sheets
+PASS previous source unchanged 3e1c881d19cb588bb8c54504528036d9a8a2b1bc7dbbbbdc0b22b17a0348b9e5
+LIMITS: Fix 2 reconnects typed references, not all record types to executable roles. Existing recognition and reuse consumers continue under their original restrictions. Bounded tests; no physical loss/recovery retest. No new mathematical rule, selector or scheduler.
+Additional autonomous-use probe:
+8 additional ordinary ticks: 2 witnessed walker trials; 0 used repaired pre-activation relationship pairs

@@ -1,0 +1,19 @@
+Ticks 8 records 6569
+Ticks 16 records 21459
+Ticks 24 records 23371
+Ticks 32 records 29260
+PASS fully occupied trials closed: 21 mixed: 9 families: ['paths', 'roles'] nested references: 0 open trials: 4
+Boundary role #311 first closure #310
+PASS unchanged master state map: 16 paths; 1 cycles
+PASS fully occupied trials closed: 15 mixed: 6 families: ['paths', 'roles'] nested references: 0 open trials: 2
+Boundary role #11141 first closure #11140
+PASS same-file migration, historical prefix: 11137 physical replay: 21619
+PASS fully occupied trials closed: 15 mixed: 6 families: ['paths', 'roles'] nested references: 0 open trials: 2
+Boundary role #11141 first closure #11140
+PASS deterministic continuation
+PASS fully occupied trials closed: 16 mixed: 7 families: ['paths', 'roles', 'zn'] nested references: 1 open trials: 2
+Boundary role #11141 first closure #11140
+PASS direct nested construction: inner #11140 outer #21935; original inner boundary preserved
+LIMIT: physical replay of the separate nested probe not completed within execution limit.
+PASS original source unchanged: 02407da5526d713331faa5fde695bdc343ff0affc13bb16420425aff58c61247
+LIMIT: structural closure, not arbitrary execution or numeric correctness. Existing literal mergers and nested reduction rules retained.

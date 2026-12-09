@@ -1,0 +1,9 @@
+split : 656 resources; 78 characters
+recipe=I : 3 resources; 32 characters
+family=roles : 125 resources; 87 characters
+0 : 57 resources; 76 characters
+family=paths : 9 resources; 58 characters
+unmatched-attribute-xx : 0 resources; 0 characters
+PASS: search does not alter any record
+PASS: new returned paths visible automatically
+PASS: original Engine class unchanged; no autonomous exploration changes

@@ -1,0 +1,13 @@
+PASS all Stage 28 function bodies retained except witness_sync imprint extension; one return override added
+BASELINE64 {"cycles": 3, "roles": 230, "relations": 109, "zero_returns": 1681, "workspace_routes": 23, "workspace_executions": 17, "paths": 35, "records": 14324, "relation_types": {"slot": 16, "tangent": 31, "difference": 10, "addition": 28, "repeat": 16, "group": 8}}
+RESTORED64 {"cycles": 3, "roles": 230, "relations": 109, "zero_returns": 1681, "workspace_routes": 23, "workspace_executions": 17, "paths": 35, "records": 14324, "relation_types": {"slot": 16, "tangent": 31, "difference": 10, "addition": 28, "repeat": 16, "group": 8}}
+PASS original master frontier and state map
+PASS restored observer and active recognition roles; not proof of independent emergence
+PASS 1681 returns indexed and linked reciprocally to blank marker and actual master 2
+PASS deterministic 64-tick replay
+PASS 642 returns indexed and linked reciprocally to blank marker and actual master 2
+PASS physical master imprints 5108 events; all 642 participating ZN return imprints and reciprocal stamps; both full witness stores
+PASS actual master character sheet exposes all saved master imprints
+PASS exact save/load and continuation, subsequent save extends master history
+PASS Stage 28 and Stage 29 unchanged
+LIMITS: Restoration preserves inherited supplied observers and addressing. No independent replacement claimed. Physical persistence bounded; new build requires separate archive. No historical runtime archive migration tested.

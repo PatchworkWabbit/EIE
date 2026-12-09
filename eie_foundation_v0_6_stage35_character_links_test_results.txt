@@ -1,0 +1,10 @@
+PASS exact historical prefix: 5980 records
+Returned resources: 5349 addressable local sheets: 15152 learned route roles: 3 ordinary explorer starts: 6 route reuses from ordinary starts: 6
+PASS same-file physical replay and reconstruction: 20068 stamped records
+Returned resources: 13333 addressable local sheets: 38158 learned route roles: 15 ordinary explorer starts: 20 route reuses from ordinary starts: 20
+Structural ordinary run: 64 ticks; 50591 records; 35 paths; 3 master cycles
+Alternate contexts from ordinary starts: 10 ; actual local orientation visits in those contexts: 0
+Route direction examples: [('I', 'IIIII'), ('I', 'IIIII'), ('I', 'IIIII'), ('I', 'IIIII'), ('I', 'IIIII')]
+Route reuse from ordinary contexts: [(18750, 338, 18746), (18760, 6060, 18746), (18772, 6623, 18768), (18782, 7243, 18768), (18792, 7837, 18768)]
+PASS original source unchanged
+LIMIT: existing learned rooted alternatives are offered to the inherited queue, not an independently derived full search scheduler. No assertion of arbitrary operational execution or general optimisation.

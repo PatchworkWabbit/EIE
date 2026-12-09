@@ -1,0 +1,11 @@
+Stage 41 regression results: structural and physical tests executed separately
+PASS matched 32 ticks; original primitive map unchanged
+Stage 40: {'records': 29261, 'paths': 16, 'cycles': 1, 'earned_slots': 16, 'max_single_split': 5, 'closed_expressions': 21, 'closed_result_witnesses': 0, 'parent_reuses': 0, 'nested_queue': 12, 'live_queue': 0, 'registered_roles': 169, 'lifecycle_roles': 7}
+Stage 41: {'records': 29262, 'paths': 16, 'cycles': 1, 'earned_slots': 16, 'max_single_split': 5, 'closed_expressions': 21, 'closed_result_witnesses': 10, 'parent_reuses': 0, 'nested_queue': 12, 'live_queue': 0, 'registered_roles': 169, 'lifecycle_roles': 7}
+Autonomous enclosing-expression result reuse observed: False
+PASS same-file activation; historical records unchanged: 6570
+PASS direct nested operand test: 310 -> [9] in enclosing trial 7673 reduction 8005
+PASS physical same-file replay: 9560 stamped records
+PASS deterministic continuation
+PASS Stage 40 unchanged: 4e8daa1e5952a897f62aeff6ccb4c63355eb8f81a7b64f02ab9595fc6f4e507f
+LIMIT: boundary candidate reuse only; no arbitrary callable composition, no new capacity or mathematical law. Direct construction is not autonomous discovery.

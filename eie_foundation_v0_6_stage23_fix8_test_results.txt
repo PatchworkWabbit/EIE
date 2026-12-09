@@ -1,0 +1,10 @@
+PASS Autonomous target-free 256-tick workload; identical frontier, cycles and primitive states
+PASS All comparisons validated: exact oriented state, full primitive ancestry, strictly fewer transitions, Z0 availability
+PASS Actual route associations, Z0 returns, descendant visits; original contexts remain scheduled
+EXAMPLE {"route_comparison": 988, "route_original_context": 30904, "route_context": 31088, "route_pattern": 4284, "route_long": 894, "route_short": 113, "route_binding": 31089, "pattern_context": 31087, "kind": "alternative rooted route associated and returned; no original branch removed", "reuse_id": 31092}
+METRICS {"old_records": 114998, "new_records": 116422, "paths": 176, "cycles": 13, "comparisons": 94, "reuses": 121, "recipient_contexts": 93, "new_alternative_contexts": 90, "new_alternative_visits": 4, "pending_feedback": 0, "pending_contexts": 0}
+PASS Full deterministic replay and archive integrity
+PASS Manual catchup preserves master frontier and all primitive paths
+PASS Bounded physical save/load, original timestamps, reciprocal imprints, character sheet, deterministic resume
+PASS Original Stage 22 source unchanged
+LIMITS: local rooted path comparison only. Host supplies comparison/association wiring, not path or result. Fewer transitions is not measured speedup. Master order unchanged; no original branches pruned. No general scheduler optimiser, arbitrary transformation equivalence, or autonomous role-hypothesis confirmation established. Physical persistence bounded; fresh archive required.

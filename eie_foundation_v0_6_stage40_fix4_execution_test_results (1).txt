@@ -1,0 +1,13 @@
+PASS execution #75364 merge [202, 203] -> [75358] kind: live structural split/merge
+PASS execution #75938 merge [202, 203, 204] -> [29307] kind: existing structural witness recall
+PASS autonomous matched 80 ticks: 87285 records; 46 paths; 4 master cycles; 2 structural executions; original master map identical
+PASS Stage 39 archive loaded and original prefix preserved: 6569
+PASS execution #8388 split [309] -> [262, 5, 5] kind: live structural split/merge
+PASS direct expression split through ordinary nested workspace, no frontier advancement
+PASS Stage 39 archive loaded and original prefix preserved: 6569
+PASS execution #9351 split [309] -> [262, 5, 5] kind: live structural split/merge
+PASS direct expression split through ordinary nested workspace, no frontier advancement
+PASS physical replay and same-file reload: 12666 stamped records
+PASS deterministic continuation: 12781 records
+PASS original Stage 39 unchanged: cc3c42e3ba4c25701d9ae23f066a1e5319fbf416b89f1a0f479588dfac3cba17
+LIMIT: live dispatch adds structural split/merge only; arbitrary operational roles or composed functions are not universally executable. Other unresolved spans retain original nested waiting index. No independent mathematical discovery asserted. Physical persistence tested on bounded direct split archive; autonomous run structural timing mode.

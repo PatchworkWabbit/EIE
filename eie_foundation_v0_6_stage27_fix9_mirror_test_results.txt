@@ -1,0 +1,34 @@
+BASELINE {"records": 37097, "paths": 82, "cycles": 6, "roles": 389, "workspaces": 0, "mirrors": 0, "executions": 0, "continuations": 0, "role_operand_witnesses": 0, "execution_inputs": {}, "relations": {"slot": 33, "tangent": 75, "difference": 24, "addition": 108, "repeat": 56, "group": 60, "cancellation": 2}}
+UPGRADE {"records": 39194, "paths": 82, "cycles": 6, "roles": 390, "workspaces": 20, "mirrors": 20, "executions": 20, "continuations": 3, "role_operand_witnesses": 1031, "execution_inputs": {"roles": 20}, "relations": {"slot": 33, "tangent": 75, "difference": 24, "addition": 108, "repeat": 56, "group": 60, "cancellation": 2}}
+PASS 128 autonomous ticks, identical master state map and frontier; no manual targets
+LIVE 1033 role 527 source 527 roles effects [1029, 1030, 1031] slot 70
+LIVE 2016 role 534 source 534 roles effects [2012, 2013, 2014] slot 70
+LIVE 2774 role 2349 source 2349 roles effects [2770, 2771, 2772] slot 71
+LIVE 3421 role 2354 source 2354 roles effects [3417, 3418, 3419] slot 71
+LIVE 4192 role 3791 source 3791 roles effects [4188, 4189, 4190] slot 71
+LIVE 4917 role 3794 source 3794 roles effects [4913, 4914, 4915] slot 70
+LIVE 7417 role 7090 source 7090 roles effects [7413, 7414, 7415] slot 70
+LIVE 8075 role 7093 source 7093 roles effects [8071, 8072, 8073] slot 71
+LIVE 8631 role 7096 source 7096 roles effects [8627, 8628, 8629] slot 71
+LIVE 9188 role 7742 source 7742 roles effects [9184, 9185, 9186] slot 70
+LIVE 9817 role 9512 source 9512 roles effects [9813, 9814, 9815] slot 70
+LIVE 10374 role 9517 source 9517 roles effects [10370, 10371, 10372] slot 71
+LIVE 18513 role 18296 source 18296 roles effects [18509, 18510, 18511] slot 71
+LIVE 19109 role 18825 source 18825 roles effects [19105, 19106, 19107] slot 71
+LIVE 21995 role 21786 source 21786 roles effects [21991, 21992, 21993] slot 71
+LIVE 24231 role 24008 source 24008 roles effects [24227, 24228, 24229] slot 70
+LIVE 24731 role 24426 source 24426 roles effects [24727, 24728, 24729] slot 71
+LIVE 25255 role 24947 source 24947 roles effects [25251, 25252, 25253] slot 71
+LIVE 29329 role 29131 source 29131 roles effects [29325, 29326, 29327] slot 71
+LIVE 33338 role 33092 source 33092 roles effects [33334, 33335, 33336] slot 71
+PASS Fresh live effects, not historical result recall; actual turn ancestry, mirror and Z0 return verified
+PASS Role operands admitted to witness index and actually executed
+REOPEN 4205 outputs [5, 5] slots [70, 71]
+REOPEN 11668 outputs [73, 74, 75] slots [84, 85, 86]
+REOPEN 34540 outputs [4, 8] slots [70, 71]
+PASS Multiple-output reductions reopen matching earned slots
+PASS Full deterministic replay of stamped 128-tick archive
+PASS Manual catchup preserves frontier and paths
+PASS Bounded physical save/load, reciprocal mirror imprints, deterministic continuation
+PASS Stage 26 unchanged
+LIMITS: Host dispatch is supplied and only implements observed association-return-release. Role data can be used as operands, but arbitrary role execution is not established. I witnesses order existing slots; linear relationship walker remains inherited; S witnesses recorded, not a learned general scheduler. Multi-output reductions can reopen earned capacity; further composition may remain pending. The inherited workspace scheduler and ray observer remain in place. No arbitrary Python execution. Fresh archive required. Physical persistence bounded.

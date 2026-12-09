@@ -1,0 +1,13 @@
+PASS Fix 1/2 baseline: 1601 returned resources; all eligible source records and registered roles/pathways linked; hypotheses: 0
+PASS same-archive activation: 5979 historical stamped records unchanged
+PASS existing slot and core split connectivity: (11, 20, 0, 20, 1601)
+PASS continued master, Fix 1/2 resource coverage: 4922 returned resources; hypotheses: 0
+PASS existing and newly earned slots: (11, 50, 0, 50, 4922)
+PASS same-file deterministic replay after continuation: 18425 stamped records; 9 paths; 0 cycles
+48-tick archive: core configurations already admitted before fix: 0 / 75 after: 75
+PASS structural slot access: (18, 75, 0, 75, 9343)
+80-tick autonomous structural test: 63531 records; 16702 returned resources; 52 resource families; 1 hypothesis-bearing trials; 46 paths; 4 cycles
+PASS slots, distinct core configurations, visited, pending, blank neighbors: (39, 116, 0, 116, 16702)
+PASS isolated admission probe in both independent slots: 52 record families; 104 configurations, no result or verification required
+  Families: archive_workspaces, compressions, core_fragments, core_functions, core_merges, core_observations, core_patterns, core_splits, core_witnesses, counter, cycles, expression_visits, feedback, master_visits, mergers, nested_candidates, nested_reuses, operands_all, operational_patterns, operators, orientations, path_index, paths, pattern_candidates, pattern_contexts, plane, primitives, recursive_expressions, relations, role_applications, roles, route_comparisons, route_reuses, shape_applications, shape_composites, shape_merges, shape_splits, shape_trials, splitters, traversal_patterns, traversals, work, work_allowances, workspace_continuations, workspace_executions, workspace_mirrors, workspace_routes, zero_applications, zero_bindings, zero_releases, zero_returns, zn
+PASS previous source unchanged; no new slots, selector, scheduler, arithmetic, or execution semantics introduced. Availability is not a claim of verified mathematical output.

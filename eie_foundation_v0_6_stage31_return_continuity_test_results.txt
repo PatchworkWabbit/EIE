@@ -1,0 +1,14 @@
+PASS original Stage 31 opened unchanged: 1607 records; same archive format and filename
+PASS direct returns: 1601 / 1601 eligible records; 7 paths; 43 roles
+PASS no new role, path or master advancement during return coverage
+PASS 10432 reciprocal return/participant pairs; 5952 complete stamped records in both stores
+PASS direct returns: 2969 / 2969 eligible records; 8 paths; 80 roles
+PASS 20817 reciprocal return/participant pairs; 11101 complete stamped records in both stores
+PASS same-file save/load and deterministic continuation: 5952 -> 11101 records
+PASS complete primary archive loss: recovered 11101 / 11101 exact original records, hashes and timestamps
+PASS direct returns: 3221 / 3221 eligible records; 8 paths; 92 roles
+PASS deterministic continuation after recovery
+PASS direct returns: 588 / 588 eligible records; 5 paths; 22 roles
+PASS existing active master association preserved
+PASS original Stage 31 source unchanged 3ab45f7c9b548d2c41049e184c1d094efa388e28a794cb2346d91dac26d965f5
+LIMITS: Stage 31 same-file continuation verified, earlier schemas not verified. Coverage excludes command records and its own bookkeeping; returned records are not thereby mathematical proofs. Administrative coverage adds storage and work. Universal operational reuse is Fix 2 onward.

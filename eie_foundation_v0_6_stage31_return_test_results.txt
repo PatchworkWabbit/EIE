@@ -1,0 +1,19 @@
+PASS only original return and sheet display functions changed; master sheet extended; other function bodies unchanged
+STAGE30 {"paths": 35, "records": 14324, "cycles": 3, "roles": 230, "returns": 1681, "workspace_routes": 23, "workspace_executions": 17}
+STAGE31 {"paths": 35, "records": 14324, "cycles": 3, "roles": 230, "returns": 1681, "workspace_routes": 23, "workspace_executions": 17}
+PASS matched 64-tick original frontier, registered roles and recorded activity counts
+PASS 1681 existing return events with source, actual Z0, binding, and existing role links; no invented roles
+Return events with existing role references: 1077
+Distinct roles linked to returns: 230 / 230
+PASS full deterministic archive replay
+PASS 642 existing return events with source, actual Z0, binding, and existing role links; no invented roles
+Return events with existing role references: 427
+Distinct roles linked to returns: 128 / 128
+PASS 642 physical reciprocal return imprints and all 5109 records in both witness databases
+PASS existing master and ZN sheet views expose actual return histories
+PASS bounded physical save, load and continuation
+Direct source returns by family: {"compressions": 3, "core_observations": 2, "core_patterns": 199, "core_splits": 115, "expression_visits": 10, "paths": 12, "pattern_candidates": 5, "primitives": 13, "provisional_expressions": 9, "recursive_expressions": 10, "relations": 1, "roles": 76, "shape_merges": 10, "shape_splits": 2, "shape_trials": 2, "traversal_patterns": 232, "work": 4, "workspace_executions": 17, "workspace_routes": 23, "zero_applications": 4, "zero_bindings": 107, "zero_releases": 107, "zero_returns": 107}
+Paths directly returned: 12 / 35
+Roles directly returned as source: 76 / 230
+PASS Stage 30 unchanged 4574b6aa8c9c718717ea652c6842fd0ccc88e6561faab69cbaebe283546fa7f4
+LIMITS: Every emitted *0 return linked; this does not prove every newly discovered record independently invokes *0. Role links reference existing registered roles, not new mathematical rules. Fix 2 onward outstanding. Existing ray observer and workspace addressing unchanged. Physical persistence bounded; use a new archive.

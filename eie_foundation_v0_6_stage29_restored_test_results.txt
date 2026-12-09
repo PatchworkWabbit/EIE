@@ -1,0 +1,5 @@
+PASS identical original master frontier and primitive state map
+eie_foundation_v0_6_stage28_fix9_routes {"paths": 35, "cycles": 3, "records": 14324, "routes": 23, "mixed_routes": 5, "live": 17, "distinct": 14, "returned": 1681}
+eie_foundation_v0_6_stage29_restored {"paths": 35, "cycles": 3, "records": 13880, "routes": 23, "mixed_routes": 5, "live": 17, "distinct": 14, "returned": 1638}
+PASS all returned associations indexed and linked to Z0
+PASS deterministic replay
