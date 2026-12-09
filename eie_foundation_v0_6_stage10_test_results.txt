@@ -1,0 +1,13 @@
+AUTONOMOUS {"records": 13597, "paths": 176, "cycles": 13, "roles": 15, "role_applications": 41, "shapes": 25, "slots": 131, "trials": 38, "available_sources": 10454, "unaddressed_sources": 0, "unindexed_records": 0, "relation_backlog": 9966, "role_scan_backlog": 9939, "ready_literal_pairs": 1224, "waiting_literal_paths": 1679, "return_queue": 80, "ready_association_trials": 122, "nested_queue": 0, "unresolved_nested_witness_keys": 0, "local_exploration_contexts": 254, "nested_reuses": 0, "completed_nested_candidates": 0}
+PASS all recorded roles directly available; no admission gate; eleven earned slots; old 1:8 quotas bypassed
+PASS autonomous full deterministic replay
+CATCHUP_BEFORE {"available_sources": 3345, "unaddressed_sources": 0, "unindexed_records": 0, "relation_backlog": 3143, "role_scan_backlog": 3129, "ready_literal_pairs": 350, "waiting_literal_paths": 360, "return_queue": 41, "ready_association_trials": 35, "nested_queue": 0, "unresolved_nested_witness_keys": 0, "local_exploration_contexts": 94, "nested_reuses": 0, "completed_nested_candidates": 0}
+CATCHUP_AFTER {"available_sources": 3588, "unaddressed_sources": 0, "unindexed_records": 0, "relation_backlog": 3159, "role_scan_backlog": 3129, "ready_literal_pairs": 318, "waiting_literal_paths": 360, "return_queue": 72, "ready_association_trials": 104, "nested_queue": 0, "unresolved_nested_witness_keys": 0, "local_exploration_contexts": 114, "nested_reuses": 0, "completed_nested_candidates": 0}
+PASS 32 catchup passes; no new paths or counter movement; ready pairs processed
+PASS save/load preserves pending nested trial, bindings, timestamps, frontier and both witness copies
+MANUAL_NESTED {"trial": 5711, "edges": 8, "completed_candidates": 1, "result_recipe": "SSS", "records_after_continuation": 6825}
+PASS manual 1+1+1 resolved using existing addition witnesses; no new path; same continuation after reload
+PASS continuation saved and reopened without record changes
+PASS Stage 9 source preserved
+PASS unsupported mixed product remains unresolved
+DONE: no proof of independent multiplication or arbitrary nested algebra; old observer interpretations remain.

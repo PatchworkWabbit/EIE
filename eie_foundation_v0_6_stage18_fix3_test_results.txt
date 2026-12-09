@@ -1,0 +1,15 @@
+AUTONOMOUS {"ticks": 256, "paths": 176, "cycles": 13, "records": 11899, "baseline_expression_applications": 0, "expression_applications": 31, "roles": {"difference": 6, "slot_relation": 7, "add": 11, "multiply": 6, "group": 1}, "seeds": 38, "pending_seeds": 0, "nested_queue": 11, "literal_candidates": 3, "literal_confirmed": 1}
+AUTONOMOUS {"ticks": 512, "paths": 365, "cycles": 27, "records": 28521, "baseline_expression_applications": 0, "expression_applications": 62, "roles": {"difference": 9, "slot_relation": 14, "add": 22, "multiply": 12, "group": 5}, "seeds": 77, "pending_seeds": 0, "nested_queue": 22, "literal_candidates": 4, "literal_confirmed": 1}
+AUTONOMOUS {"ticks": 768, "paths": 553, "cycles": 40, "records": 50839, "baseline_expression_applications": 0, "expression_applications": 97, "roles": {"difference": 12, "slot_relation": 17, "add": 36, "multiply": 20, "group": 12}, "seeds": 117, "pending_seeds": 0, "nested_queue": 33, "literal_candidates": 6, "literal_confirmed": 1}
+AUTONOMOUS {"ticks": 1024, "paths": 742, "cycles": 54, "records": 78455, "baseline_expression_applications": 0, "expression_applications": 129, "roles": {"difference": 15, "slot_relation": 21, "add": 48, "multiply": 26, "group": 19}, "seeds": 161, "pending_seeds": 0, "nested_queue": 51, "literal_candidates": 7, "literal_confirmed": 1}
+PASS All five indexed exact relation roles reached autonomous expression reuse; no manual mathematical prompts; provisional literal joins remain active
+PASS Complete primitive state map and master frontier identical at every checkpoint
+ROLE_DESCENDANTS {"queued_expanders": 483, "ready_configs": 3, "executed_successor_trials": 0}
+PASS Role-bearing configurations feed existing witnessed relationship queues; execution of their successors not guaranteed within workload
+PASS No restored multiplication-specific substitution helper
+EXAMPLE {"application": 61102, "trial": 45956, "witness": 2677, "inputs": ["SS", "SS"], "outputs": ["SSSS"]}
+PASS Full 1024-tick deterministic structural replay, fingerprints and clocks
+PASS Manual catch-up preserves primitive frontier
+PASS Bounded save/load, pending traversal and role work, original timestamps, reciprocal witnesses, identical continuation
+PASS Stage 17 source preserved
+LIMITS: Exact witnessed roles only. Wiring existing role work into previously earned expression capacity, not discovery of a new law. Shape selection prefers a matching result split or first free earned capacity; role-first tuple is association representation only. Existing role-work scan and budget remain. Fresh archive required. Full physical persistence tested on bounded archive only.

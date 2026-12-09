@@ -1,0 +1,12 @@
+PASS split and inverse merge earned from first two observed I actions, before S; no fixed template
+PASS master progression unchanged; existing representation families available through Z0
+PASS 2I recorded before numeric counter 2; later linked to counter 2; IIIIS and S retain independent equivalent-state evidence
+AUTONOMOUS {"ticks": 256, "records": 8756, "paths": 176, "cycles": 13, "split_role": 13, "merge_role": 15, "first_counter_2": 879, "early_2I": 43, "available_associations": 6015, "repeat_witnesses": 144, "indexed_repeat_witnesses": 144, "autonomous_repeat_applications": 8, "shape_splits": 24}
+PASS all literal repeat witnesses indexed and independently checked; automatic exact multiplication reuse executed
+MANUAL_2x2 {"application": 8766, "witness": 1956, "inputs": [640, 640], "output": 1941}
+PASS manual exact 2 x 2 witness returns SSSS without generating paths
+PASS deterministic full replay
+PASS catch-up preserves primitive frontier
+PASS bounded save/load/resume and independent stamped witnesses
+PASS Stage 13 source unchanged
+DONE: exact repeated-block reuse only; no general distributivity, new shape primitive or pi supplied.

@@ -1,0 +1,16 @@
+AUTONOMOUS {"ticks": 256, "paths": 176, "cycles": 13, "records": 14880, "equivalent_reuses": 75, "roles": {"difference": 9, "add": 32, "multiply": 28, "group": 6}, "exact_shape_applications": 16, "nested_equivalent_reuses": 75}
+AUTONOMOUS {"ticks": 512, "paths": 365, "cycles": 27, "records": 35705, "equivalent_reuses": 181, "roles": {"difference": 20, "add": 78, "multiply": 59, "group": 24}, "exact_shape_applications": 28, "nested_equivalent_reuses": 181}
+AUTONOMOUS {"ticks": 768, "paths": 553, "cycles": 40, "records": 63208, "equivalent_reuses": 308, "roles": {"difference": 30, "add": 136, "multiply": 94, "group": 48}, "exact_shape_applications": 43, "nested_equivalent_reuses": 308}
+AUTONOMOUS {"ticks": 1024, "paths": 742, "cycles": 54, "records": 97363, "equivalent_reuses": 467, "roles": {"difference": 42, "add": 206, "multiply": 133, "group": 86}, "exact_shape_applications": 59, "nested_equivalent_reuses": 467}
+PASS Autonomous equivalent reuse; no manually requested expressions; complete primitive state map and master frontier preserved
+EXAMPLE {"application": 57375, "trial": 57370, "witness": 2772, "original": ["SS", "SS"], "substituted": ["IIIISIIIIS", "SS"], "output": ["SSSS"], "proofs": [{"equivalent_input": 1290, "witness_input": 939, "equivalence_witnesses": [1294]}, {"equivalent_input": 939, "witness_input": 939, "equivalence_witnesses": []}]}
+PASS Full 1024-tick deterministic structural replay, fingerprints and clocks
+PASS Different orientations, different values and different literal recipes rejected; same full-state feedback accepted for rooted roles
+REPRESENTATION compressions 943 witness 2772
+REPRESENTATION plane 940 witness 2772
+REPRESENTATION path_index 942 witness 2772
+PASS Manual role reuse accepts existing compression, oriented plane and path-index representations; no path generated
+PASS Manual catch-up preserves primitive frontier
+PASS Bounded save/load, equivalence queues, original timestamps, reciprocal witnesses, character sheet and identical continuation
+PASS Stage 18 source preserved
+LIMITS: Rooted path operands only (and explicit plane/index/compression aliases); no arbitrary expression or role equivalence. Single-position direct feedback substitutions seeded from existing automatic role work; further combinations use existing walker. Full oriented-state equality required; literal slots require identical recipe. Existing recognition and scheduling rules remain; full physical persistence tested only on bounded archive. Fresh archive required.

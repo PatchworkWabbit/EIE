@@ -1,0 +1,13 @@
+AUTONOMOUS 256 {"records": 19007, "paths": 176, "cycles": 13, "literal_candidates": 15, "chained_literals": 12, "confirmed_literals": 1, "role_hypotheses": 27, "role_resolutions": 0, "max_literal_depth": 3, "pending_continuations": 459}
+AUTONOMOUS 512 {"records": 45075, "paths": 365, "cycles": 27, "literal_candidates": 32, "chained_literals": 28, "confirmed_literals": 1, "role_hypotheses": 63, "role_resolutions": 0, "max_literal_depth": 4, "pending_continuations": 1454}
+AUTONOMOUS 768 {"records": 77542, "paths": 553, "cycles": 40, "literal_candidates": 45, "chained_literals": 39, "confirmed_literals": 1, "role_hypotheses": 105, "role_resolutions": 0, "max_literal_depth": 4, "pending_continuations": 3018}
+AUTONOMOUS 1024 {"records": 117718, "paths": 742, "cycles": 54, "literal_candidates": 60, "chained_literals": 53, "confirmed_literals": 1, "role_hypotheses": 143, "role_resolutions": 0, "max_literal_depth": 4, "pending_continuations": 4696}
+PASS Autonomous provisional chains and role hypotheses; original S/I map and master progression unchanged
+FIRST_CHAIN {"id": 2071, "recipe": "IIIIIIIIII", "parents": [1857], "confirmed": false}
+PASS Full autonomous archive deterministic structural replay and integrity
+PASS Manual catch-up preserves frontier and does not promote unconfirmed operands
+PASS Bounded save/load while unresolved, reciprocal timestamp imprints, character sheet, pending continuations, identical resume
+MANUAL_ROLE_PROBE progress 0 13095 None
+MANUAL_ROLE_PROBE progress 1 13095 None
+MANUAL_ROLE_PROBE progress 2 13095 [63524]
+PASS separate manual role probe 63524 {'provisional_expression': 2508, 'provisional_trial': 2506, 'provisional_result': 535, 'path': 535, 'provisional_witness': 62907, 'provisional_dependencies': [1857], 'provisional_parent_confirmations': [13095], 'provisional_inputs': [941, 1857, 535], 'kind': 'witnessed role expression reduction after provisional dependencies; no new law'}

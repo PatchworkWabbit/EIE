@@ -1,0 +1,14 @@
+AUTONOMOUS 256 STAGE15 {"records": 8743, "paths": 176, "master_cycles": 13, "trials": 54, "role_trials": 0, "role_occurrences": {}, "provisional_candidates": 0} FIX1 {"records": 10390, "paths": 176, "master_cycles": 13, "trials": 54, "role_trials": 14, "role_occurrences": {"split": 14}, "provisional_candidates": 0}
+AUTONOMOUS 512 STAGE15 {"records": 20739, "paths": 365, "master_cycles": 27, "trials": 108, "role_trials": 0, "role_occurrences": {}, "provisional_candidates": 0} FIX1 {"records": 25460, "paths": 365, "master_cycles": 27, "trials": 108, "role_trials": 33, "role_occurrences": {"split": 33}, "provisional_candidates": 0}
+AUTONOMOUS 768 STAGE15 {"records": 36607, "paths": 553, "master_cycles": 40, "trials": 162, "role_trials": 0, "role_occurrences": {}, "provisional_candidates": 0} FIX1 {"records": 46152, "paths": 553, "master_cycles": 40, "trials": 162, "role_trials": 48, "role_occurrences": {"split": 48}, "provisional_candidates": 0}
+AUTONOMOUS 1024 STAGE15 {"records": 55638, "paths": 742, "master_cycles": 54, "trials": 216, "role_trials": 0, "role_occurrences": {}, "provisional_candidates": 0} FIX1 {"records": 71997, "paths": 742, "master_cycles": 54, "trials": 216, "role_trials": 63, "role_occurrences": {"split": 62, "difference": 1}, "provisional_candidates": 0}
+PASS Autonomous association trials follow actual prior witnesses; each changes only its recorded slot; no archive-adjacency successor edges
+PASS Original master frontier and complete primitive state map match Stage 15 at every checkpoint
+WALK_COUNTS {"validated_advances": 158, "seeds": 58, "edges": 393644, "pending_tasks": 1887, "parked_tasks": 0}
+CONNECTIVITY {"available_sources": 51299, "reachable_from_root": 51299, "not_connected": 0}
+PASS Every admitted association is reachable through recorded relationships in the measured graph
+PASS 1024-tick deterministic structural replay
+PASS Manual catch-up does not advance the primitive frontier
+PASS Bounded save/load, original timestamp witness copies, discovery-sheet history and deterministic continuation
+PASS Stage 15 original source unchanged; Stage 15 multiplication-specific substitution retained for Fix 2
+LIMITS: No autonomous provisional candidates in 1024 ticks; no claim of exhaustive graph traversal or learned optimiser. Persistence tested on bounded workload. Other schedulers and mathematical observers unchanged.

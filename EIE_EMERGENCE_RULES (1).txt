@@ -1,0 +1,14 @@
+EIE emergence contract (user-approved design)
+1. Z0 is genesis; every ZN inherits association, return, release, recovery and I/S exploration.
+2. S and I are the only mathematical primitives. Complete I cycles before advancing the S counter.
+3. All four oriented counters are valid. Identity, orientation and numerical value are distinct.
+4. Reuse existing witnessed capabilities before proposing any new mathematical rule.
+5. No parallel mathematical counters, automatic resets, forced orientation framing or result generators.
+6. Earn expression capacity from actual splitter/counter witnesses. Preserve all original pathways.
+7. All compatible associations are potential exploration material; unresolved expressions remain unresolved.
+8. Ordinary exploration is target-free; repair requests are explicitly separated and identified.
+9. Return verified discoveries to Z0, including reciprocal identity/time imprints; no compression of originals.
+10. Any new mathematical interpretation, scheduler policy or shortcut requires prior user approval.
+11. Distinguish supplied infrastructure, inherited observers, witnessed reuse and independently established laws.
+12. Do not claim mathematical emergence from matching a result alone. Preserve uncertainty and evidence.
+

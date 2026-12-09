@@ -1,0 +1,10 @@
+AUTONOMOUS {"records": 7478, "paths": 176, "stage11_paths": 176, "cycles": 13, "stage11_cycles": 13, "traversals": 1793, "patterns": 1320, "unique_repeated_routes": 112, "available_sources": 4578}
+PASS 256-tick primitive paths, states and genesis counter match Stage 11
+PASS every traversal has an actual source event; every repeated route has two matching ordered witnesses; all available through Z0
+PASS full deterministic replay
+PASS manual catch-up logs traversals without advancing or generating paths
+PASS pattern can be associated and returned through existing Z0 functions
+PASS character and discovery sheets expose stamped histories; both independent stores retain exact records and imprints
+PASS save/load/resume preserves unfinished work and matching traversal/pattern histories
+PASS Stage 11 source unchanged
+DONE: exact route logging and repeated-route witnesses only; no learned traversal policy, optimiser, general law or mixed product claimed.

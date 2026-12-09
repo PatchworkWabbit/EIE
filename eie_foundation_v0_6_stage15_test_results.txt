@@ -1,0 +1,16 @@
+PASS original primitive pathways and master progression unchanged at 128 ticks
+PASS literal turn notation before earned counter; counter-reference notation afterward
+NOTATION [{"path": 9, "tokens": [{"action": "I", "units": "11", "counter": null, "expanded": "II", "notation": "II", "turn_witness": 9}], "expanded_recipe": "II", "state": ["-0", "", "", "", ""], "notation": "II", "literal_score": "1I1I"}, {"path": 9, "tokens": [{"action": "I", "units": "11", "counter": 878, "expanded": "II", "notation": "C#878:I"}], "expanded_recipe": "II", "state": ["-0", "", "", "", ""], "notation": "C#878:I", "literal_score": "1I1I"}]
+AUTONOMOUS_BEFORE_MANUAL_PROBE {"ticks": 128, "records": 3845, "paths": 82, "repeat_witnesses": 56, "provisional_candidates": 0}
+PROVISIONAL {"id": 3849, "applied_role": 665, "candidate_inputs": [1937, 639], "pattern_template": 664, "candidate_counter": 878, "candidate_context": 3848, "candidate_components": [1937, 1937], "candidate_recipe": "SSSSSSSS", "kind": "provisional literal block substitution; not verified multiplication", "status": "provisional"}
+PASS manual pattern probe returned provisional eight-S recipe through Z0; no master path or verified product created
+PASS provisional pattern is a reusable ZN association, not a verified numeric placement
+PASS manual catch-up does not force the candidate path or falsely confirm it
+PASS unresolved pattern and reciprocal timestamp witnesses survive save/load
+CONFIRMATION {"id": 5257, "candidate_record": 3849, "candidate_relation": 5205, "candidate_path": 5182, "candidate_context": 3848, "applied_role": 665, "candidate_inputs": [1937, 639], "kind": "independent repeat witness confirms provisional pattern"}
+PASS ordinary master exploration independently confirms candidate; original provisional record preserved; exact application unlocked
+PASS full deterministic replay including candidate and confirmation
+PASS save/load continuation matches uninterrupted run
+PASS mixed-coordinate product remains unresolved; no supplied distribution
+PASS Stage 14 source unchanged
+FINAL {"records": 9351, "paths": 176, "master_cycles": 13, "pattern_candidates": 1, "confirmed": 1}

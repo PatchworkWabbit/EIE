@@ -1,0 +1,12 @@
+AUTONOMOUS {"ticks": 256, "records": 17375, "paths": 176, "master_cycles": 13, "nodes": 79, "completed": 44, "max_depth": 4, "recursive_visits": 0, "recursive_cycles": 0, "roles": {"difference": 10, "add": 17, "multiply": 17}, "pending": 610}
+AUTONOMOUS {"ticks": 512, "records": 41344, "paths": 365, "master_cycles": 27, "nodes": 172, "completed": 102, "max_depth": 4, "recursive_visits": 4, "recursive_cycles": 0, "roles": {"difference": 17, "add": 30, "multiply": 55}, "pending": 2033}
+AUTONOMOUS {"ticks": 768, "records": 71758, "paths": 553, "master_cycles": 40, "nodes": 261, "completed": 157, "max_depth": 4, "recursive_visits": 18, "recursive_cycles": 0, "roles": {"difference": 23, "add": 49, "multiply": 85}, "pending": 3990}
+AUTONOMOUS {"ticks": 1024, "records": 109797, "paths": 742, "master_cycles": 54, "nodes": 377, "completed": 232, "max_depth": 4, "recursive_visits": 34, "recursive_cycles": 0, "roles": {"difference": 71, "add": 61, "multiply": 100}, "pending": 7314}
+PASS Autonomous nested child associations with witnessed output; original primitive map and master frontier match Stage 19
+PASS Literal action slot rejects recursive-expression output aliases
+PASS Full autonomous archive deterministic structural replay and archive hash/clock validation
+DEEPEST [{"expression": 3757, "context": 3756, "role": "difference", "inputs": ["", "S"], "output": "S", "witness": 282, "reduction": null}, {"expression": 3784, "context": 3783, "role": "add", "inputs": ["", "S"], "output": "S", "witness": 946, "reduction": 3781}, {"expression": 4659, "context": 4658, "role": "difference", "inputs": ["", "S"], "output": "S", "witness": 282, "reduction": 4656}, {"expression": 11656, "context": 11655, "role": "add", "inputs": ["", "S"], "output": "S", "witness": 946, "reduction": 11653}]
+PASS Manual catch-up does not generate primitive paths or advance master
+PASS Bounded save/load, pending recursive links, local exploration queue, character sheet, reciprocal timestamps and identical continuation
+PASS Stage 19 source preserved
+LIMITS: exact witnessed producer-consumer links; one child substitution per existing consumer input position; existing rooted output only, no provisional child or general law. Reuses existing composition pass with one pending link per pass; selection follows existing observed-link order, not learned optimisation. Local contexts inherit existing expression queue. Full physical persistence tested on bounded archive. Fresh archive required.

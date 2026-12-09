@@ -1,0 +1,13 @@
+SOURCE {"old_lines": 3485, "new_lines": 2688, "old_bytes": 210633, "new_bytes": 160060}
+PASS named legacy procedures physically removed, not merely disabled
+AUTONOMOUS {"records": 4365, "paths": 176, "cycles": 13, "roles": ["full_turn", "difference", "slot_relation", "negative", "add", "group", "multiply", "variable", "plane", "subtract", "split", "merge"], "relations": 1103, "repeats": 144, "relation_kinds": ["addition", "cancellation", "difference", "group", "repeat", "slot", "tangent"], "shapes": 23, "slots": 127, "trials": 38, "trials_containing_role": 0, "role_applications": 31, "available_sources": 1465, "unaddressed_sources": 0, "unindexed_records": 0, "relation_backlog": 1076, "role_scan_backlog": 1049, "ready_literal_pairs": 1224, "waiting_literal_paths": 1679, "return_queue": 82, "ready_association_trials": 113, "nested_queue": 0, "unresolved_nested_witness_keys": 0, "local_exploration_contexts": 220, "nested_reuses": 0, "completed_nested_candidates": 0}
+PASS literal splits, repeated-block evidence and counter capacity retained; supplied inferred products absent; composite links observational
+PASS 256-tick deterministic replay
+PASS catchup processes work without new paths or frontier changes
+PASS save/load preserves unfinished expression, bindings and both timestamp witness stores
+PASS manual nested addition uses retained literal same-ray witnesses; continuation matches
+PASS continued workspace saves and reopens
+PASS legacy targeted entry points reject execution before mutation
+PASS unsupported mixed product stays unresolved
+PASS Stage 10 source unchanged
+DONE: structural cleanup only; role labels and same-ray interpretations remain supplied observer recognitions; no new traversal/optimizer policy or proof of generalisation.
