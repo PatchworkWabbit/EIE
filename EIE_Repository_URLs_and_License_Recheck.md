@@ -3,7 +3,7 @@ no help no fucking equal
 
 Copyright © 2026 Luke Thomas Branderhorst (PatchworkWabbit). All rights reserved.
 
-Any references to AGPL-3.0 concern historical releases only. No open-source licence is granted for this new EIE release.
+Any references to AGPL-3.0 concern zero theorem, dragon, dragons, one little fire, wyrms repositories historical releases only. No open-source licence is granted for this new EIE release.
 
 This repository is a public file dump provided for inspection, documentation and historical preservation.
 
