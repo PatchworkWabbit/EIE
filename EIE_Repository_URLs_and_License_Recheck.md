@@ -1,6 +1,66 @@
 fuck off ben eastwood you piece of shit. luke fucking thomas branderhorst work!
 no help no fucking equal
-original license I went with was affero! but this time its unlicensed. I retain all rights this is just a file dump. if ya work with my emergent code you release for fucking free! fuck you b and anyone helping hisbshitbass! now affero public licence v3 if they work with my code they release my code for free! layla is not associated with patchworkwabbit or his software! n and b are cunts that need to fuck n off!
+
+Copyright © 2026 Luke Thomas Branderhorst (PatchworkWabbit). All rights reserved.
+
+Any references to AGPL-3.0 concern historical releases only. No open-source licence is granted for this new EIE release.
+
+This repository is a public file dump provided for inspection, documentation and historical preservation.
+
+Previously granted licence rights remain subject to their original terms. No additional rights are granted over newly released EIE code.
+
+EIE — COPYRIGHT AND RIGHTS RESERVATION
+
+Copyright © 2026 Luke Thomas Branderhorst (PatchworkWabbit).
+
+ALL RIGHTS RESERVED.
+
+Public Disclosure — No Open-Source Licence Granted
+
+This repository is a public file dump provided for documentation, historical preservation, educational inspection, auditing and review.
+
+Public availability does not constitute permission to commercially exploit, reproduce, modify, incorporate, redistribute or create derivative works from the original EIE software.
+
+No open-source licence is granted for this release.
+
+Restricted Activities
+
+Except where permitted by applicable law, GitHub's terms of service or separate written permission from the copyright holder:
+
+- No copying or reproduction outside this repository.
+- No modification, adaptation or creation of derivative works.
+- No incorporation into third-party software or artificial intelligence systems.
+- No commercial exploitation or distribution.
+- No sublicensing, sale, rental or leasing.
+- No execution, deployment or hosting.
+
+Historical Licences
+
+References to AGPL-3.0, GPL, MIT, Apache or other licences within historical documents do not constitute adoption of those licences for this release.
+
+Previously and validly granted licence rights remain subject to their original terms.
+
+External Repository References
+
+External repository names, links, licence classifications and research records are included exclusively for documentation, comparison and auditing purposes.
+
+Their inclusion does not constitute:
+
+- A copyright assignment.
+- A declaration of software dependencies.
+- A partnership or affiliation.
+- Adoption of third-party licences.
+- Permission for third parties to incorporate original EIE software into their products.
+
+EIE and PatchworkWabbit are not affiliated with Layla.
+
+Future Licensing
+
+Any permission to incorporate original EIE software into another project must be obtained separately in writing.
+
+The copyright holder reserves the right to require public source-code disclosure, free distribution and other conditions as part of any future licensing agreement.
+
+All rights not expressly granted are reserved.
 
  license Copyright (C) 2026 [Luke T Branderhorst]. All Rights Reserved.
 
