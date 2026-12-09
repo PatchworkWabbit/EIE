@@ -2,7 +2,7 @@ fuck off ben eastwood you piece of shit. luke fucking thomas branderhorst work!
 no help no fucking equal
 original license I went with was affero! but this time its unlicensed. I retain all rights this is just a file dump. if ya work with my emergent code you release for fucking free! fuck you b and anyone helping hisbshitbass! now affero public licence v3 if they work with my code they release my code for free! layla is not associated with patchworkwabbit or his software! n and b are cunts that need to fuck n off!
 
-but until the affero license Copyright (C) 2026 [Luke T Branderhorst]. All Rights Reserved.
+ license Copyright (C) 2026 [Luke T Branderhorst]. All Rights Reserved.
 
 This software and its associated documentation files are proprietary and confidential. 
 
