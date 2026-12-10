@@ -1,0 +1,8 @@
+PASS matched 28 ticks; identical primitive state maps: 14 paths; 1 master cycles
+PASS transition witnesses: 13 I: 7 S: 6
+PASS mixed literal splits with inverse mergers: ['IS', 'IIS', 'IIIS', 'IIIIS', 'IIIISI']
+Archive records: 51169
+PASS same-file migration and exact physical replay: 6572 historical; 13088 total stamped records
+PASS deterministic continuation
+PASS Stage 42 source unchanged
+LIMIT: literal decomposition and transition lookup; not arbitrary live action composition, symbolic coordinate discovery or general callable execution.

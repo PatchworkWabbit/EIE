@@ -1,0 +1,6 @@
+PASS matched 28 autonomous ticks; original primitive map and master frontier identical
+Stage 41: {'records': 27542, 'resources': 7336, 'paths': 14, 'cycles': 1, 'widest_split': 5, 'work_passes': 8}
+Stage 42: {'records': 50651, 'resources': 13470, 'paths': 14, 'cycles': 1, 'widest_split': 7, 'work_passes': 19}
+PASS mixed I/S allowances: ['IIIISS', 'IIIISIS']
+PASS archive-backed capacity widths: [6, 7]
+PASS same-file migration and physical replay: 21489 historical records; 34140 total stamped records
