@@ -1,0 +1,20 @@
+PASS identical unactivated history 195
+ordinary 6879 {'build': 'EIE-foundation-v0.6-stage53-operational-reuse', 'enabled': True, 'earned_roles': 53, 'connected_roles': 53, 'roles_with_indexed_witnesses': 28, 'splitter_coordinate_connections': 0, 'live_primitive_uses': 0, 'scope': 'earned role availability, existing exact/structural execution, live foundational I/S; not unseen-input generalisation of every role'} shapes 4 ready set()
+ordinary 23694 {'build': 'EIE-foundation-v0.6-stage53-operational-reuse', 'enabled': True, 'earned_roles': 146, 'connected_roles': 146, 'roles_with_indexed_witnesses': 98, 'splitter_coordinate_connections': 0, 'live_primitive_uses': 0, 'scope': 'earned role availability, existing exact/structural execution, live foundational I/S; not unseen-input generalisation of every role'} shapes 6 ready set()
+ordinary 35398 {'build': 'EIE-foundation-v0.6-stage53-operational-reuse', 'enabled': True, 'earned_roles': 167, 'connected_roles': 167, 'roles_with_indexed_witnesses': 115, 'splitter_coordinate_connections': 11, 'live_primitive_uses': 0, 'scope': 'earned role availability, existing exact/structural execution, live foundational I/S; not unseen-input generalisation of every role'} shapes 9 ready set()
+PASS roles and splitter coordinate sources
+coordinate source families {'coordinate_executions': 1, 'shared_location_uses': 10}
+PASS deterministic replay
+PASS unchanged initial master progression
+PASS historical archive and new save/reload 6879
+eligible shapes 8
+PASS backlog-only mode defers a new primitive path
+PASS controlled live I on ['0+', '11', '', '', ''] -> ['i0', '11', '', '', ''] witness 35423 return 35424
+PASS controlled live S on ['0+', '1', '', '', ''] -> ['0+', '11', '', '', ''] witness 35445 return 35446
+PASS controlled live I on ['i0', '', '1', '', ''] -> ['-0', '', '1', '', ''] witness 35468 return 35469
+PASS controlled live S on ['i0', '', '1', '', ''] -> ['i0', '', '11', '', ''] witness 35491 return 35492
+PASS controlled live I on ['-0', '', '', '1', ''] -> ['-i0', '', '', '1', ''] witness 35514 return 35515
+PASS controlled live S on ['-0', '', '', '1', ''] -> ['-0', '', '', '11', ''] witness 35537 return 35538
+PASS controlled live I on ['-i0', '', '', '', '1'] -> ['0+', '', '', '', '1'] witness 35560 return 35561
+PASS controlled live S on ['-i0', '', '', '', '1'] -> ['-i0', '', '', '', '11'] witness 35583 return 35584
+PASS renamed build identity

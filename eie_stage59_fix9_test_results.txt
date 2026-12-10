@@ -1,0 +1,13 @@
+PASS historical Stage 58 prefix 24418
+ordinary 39337 {'build': 'EIE-foundation-v0.6-stage59-execution-recovery', 'enabled': True, 'pending': 0, 'recovered': 0, 'recovery_records': [], 'scope': 'original learning owner; exact typed peer or witnessed direct tangent; no restoration of deleted archive records'}
+ordinary 78243 {'build': 'EIE-foundation-v0.6-stage59-execution-recovery', 'enabled': True, 'pending': 0, 'recovered': 1, 'recovery_records': [44280], 'scope': 'original learning owner; exact typed peer or witnessed direct tangent; no restoration of deleted archive records'}
+recovery 44280 original 39456 owner 24497 witness 205 anchor 5 outputs [9]
+PASS natural recovery and explicit master return (1, 0)
+PASS five foundational connections and earned role links
+recovery 44280 original 39456 owner 24497 witness 205 anchor 5 outputs [9]
+PASS deterministic replay
+PASS renamed version identity
+recovery 44280 original 39456 owner 24497 witness 205 anchor 5 outputs [9]
+PASS JSON/checkpoint reload; SQLite excluded
+PASS controlled unsupported witness remains pending 78246
+PASS Python compilation

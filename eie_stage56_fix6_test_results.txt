@@ -1,0 +1,22 @@
+Stage 56 / Fix 6 — default test suite completed
+PASS Python compilation
+PASS identical Stage 55 historical prefix 24211
+ordinary 24416 {'build': 'EIE-foundation-v0.6-stage56-local-pre-return', 'enabled': True, 'local_uses': 5, 'by_operation': {'recursive_merger_uses': 5}, 'local_transitions': 5, 'scope': 'same active binding, existing directional spring; immediate shared imprints remain enabled'}
+ordinary 39334 {'build': 'EIE-foundation-v0.6-stage56-local-pre-return', 'enabled': True, 'local_uses': 11, 'by_operation': {'recursive_merger_uses': 11}, 'local_transitions': 11, 'scope': 'same active binding, existing directional spring; immediate shared imprints remain enabled'}
+PASS ordinary same-binding local continuation; fresh primitive transitions 2
+PASS five core definitions, all earned role links and matched master progression
+PASS deterministic ordinary replay
+PASS JSON checkpoint and ordinary local-use evidence reload (SQLite excluded)
+PASS controlled split component continuation, two active owners 39360
+PASS controlled live I starting 0+ local record 39425
+PASS controlled live S starting 0+ local record 39461
+PASS controlled live I starting i0 local record 39497
+PASS controlled live S starting i0 local record 39533
+PASS controlled live I starting -0 local record 39569
+PASS controlled live S starting -0 local record 39605
+PASS controlled live I starting -i0 local record 39641
+PASS controlled live S starting -i0 local record 39677
+PASS controlled backlog-only guard
+PASS renamed build identity
+
+LIMITATION: An earlier full save/migration attempt exceeded the execution timeout before reporting success. SQLite persistence is not certified for Stage 56. Run the provided test with --full-persistence to attempt the expensive full suite. Controlled fixtures are not ordinary replayable events.

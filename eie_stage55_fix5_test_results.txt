@@ -1,0 +1,15 @@
+PASS identical Stage 54 historical prefix 6880
+ordinary 24211 {'build': 'EIE-foundation-v0.6-stage55-recursive-merger', 'enabled': True, 'executed_merges': 2, 'pending_ordered_joins': 2, 'scope': 'actual witnessed literal path joins returned as reusable path outputs; unvisited joins remain pending'}
+ordinary 37081 {'build': 'EIE-foundation-v0.6-stage55-recursive-merger', 'enabled': True, 'executed_merges': 4, 'pending_ordered_joins': 2, 'scope': 'actual witnessed literal path joins returned as reusable path outputs; unvisited joins remain pending'}
+PASS five definitions retained, all earned roles connected
+PASS deterministic ordinary replay
+PASS historical import and save/reload
+PASS ordinary merger records and pending queue survive save/reload
+PASS split automatically offers inverse merger; I | ISS -> IISS 37127 37157
+PASS nested merge I | S -> IS, IS | S -> ISS 26761 37242
+PASS orientation 0+ 37280
+PASS orientation i0 26761
+PASS orientation -0 37310
+PASS orientation -i0 37340
+PASS missing whole remains pending; later independent arrival unlocks 37391
+PASS renamed build identity

@@ -1,0 +1,11 @@
+PASS identical unactivated genesis, 194 records
+PASS activation links existing definitions without rewriting history; S not fabricated
+Stage52 6878 records 38 functions {'I': {'role': 179, 'earned_witness': 4, 'constructor_link': 188, 'witness_link': 179, 'status': 'connected'}, 'S': {'role': 297, 'earned_witness': 287, 'constructor_link': 297, 'witness_link': 297, 'status': 'connected'}, 'full_turn': {'role': 23, 'earned_witness': 22, 'constructor_link': 23, 'witness_link': 23, 'status': 'connected'}, 'split': {'role': 13, 'earned_witness': 12, 'constructor_link': 13, 'witness_link': 13, 'status': 'connected'}, 'merge': {'role': 15, 'earned_witness': 14, 'constructor_link': 15, 'witness_link': 15, 'status': 'connected'}}
+PASS late S, all five definitions and function/observation/pattern links
+PASS deterministic replay
+PASS identical I/S path order and placements for first ordinary work slice
+PASS Stage51 saved archive read, Stage52 activation, save/reload, source JSON unchanged: 6878 records
+archive size 3421762
+PASS second ordinary exploration slice and replay: 23693 records, 44 functions
+PASS renamed source reports correct build and archive version
+PASS all tests

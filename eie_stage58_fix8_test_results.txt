@@ -1,0 +1,11 @@
+PASS historical Stage 57 prefix 24417
+ordinary 39336 {'build': 'EIE-foundation-v0.6-stage58-zn-inheritance', 'enabled': True, 'handover_path_references': 12, 'executed_inheritances': 0, 'distinct_owners': 0, 'primitive_steps': 0, 'scope': 'birth-eligible explicit handover paths; existing earned spring; not universal inheritance'}
+ordinary 78283 {'build': 'EIE-foundation-v0.6-stage58-zn-inheritance', 'enabled': True, 'handover_path_references': 32, 'executed_inheritances': 1, 'distinct_owners': 1, 'primitive_steps': 1, 'scope': 'birth-eligible explicit handover paths; existing earned spring; not universal inheritance'}
+inheritance 44280 origin 221 return 6985 owner 24496 path 18 outputs [22] predecessor None
+PASS natural inheritance provenance and actual execution (1, 0, 0)
+PASS five core definitions and earned role connectivity
+inheritance 44280 origin 221 return 6985 owner 24496 path 18 outputs [22] predecessor None
+PASS deterministic replay
+PASS renamed version identity
+inheritance 44280 origin 221 return 6985 owner 24496 path 18 outputs [22] predecessor None
+PASS JSON and checkpoint reload; SQLite excluded
