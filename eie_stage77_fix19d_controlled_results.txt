@@ -1,0 +1,10 @@
+AVAILABLE_TWO_SLOT_SHAPES [242, 336]
+PASS two original workspaces share one queued construction
+ORIGINAL_WORKSPACE 242 8984 application 9231 shared proof 9206 output 9146
+ORIGINAL_WORKSPACE 336 9005 application 9237 shared proof 9206 output 9146
+PASS both original requesting workspaces receive exact proof and original slots
+PASS later requester receives previously completed proof
+PASS original proof is not duplicated
+PASS equal destination but different orientation does not reuse wrong join
+PASS independent mathematical proof audit
+CONTROLLED {'ordered_requests': 3, 'requesting_workspaces': 5, 'delivered': [(433, 454), (8984, 9206), (9005, 9206), (9244, 9206)], 'pending': 1, 'shared_completed_keys': 1}

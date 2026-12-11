@@ -1,0 +1,11 @@
+INDEXED_ROLE 8918 addition (8610, [8644, 8659], [8846])
+PASS controlled novel mixed-coordinate composition (1, 1, 0) (2, 1, 0) -> (3, 2, 0) merge 8899 parent 8705 children [8726, 8761, 8794, 8827]
+INDEXED_ROLE 9136 addition (8610, [8659, 8659], [9064])
+INDEXED_ROLE 9137 repeat (8628, [8659, 8608], [9064])
+PASS controlled novel mixed-coordinate composition (2, 1, 0) (2, 1, 0) -> (4, 2, 0) merge 9117 parent 8927 children [8948, 8979, 9012, 9045]
+PASS exact mixed repeated-block proof recognized for shortcut 9137
+PASS mixed repeat exact role reuse 9144 application 9162 original proof 9137
+PASS controlled novel mixed-coordinate composition (1, 1, 1) (1, 1, 0) -> (0, 2, 1) merge 9326 parent 9173 children [9194, 9227, 9261]
+PASS orientation-changing join not published as addition or multiplication
+CONTROLLED {'component_trials': [8726, 8761, 8794, 8827, 8948, 8979, 9012, 9045, 9194, 9227, 9261], 'executed_component_uses': [8741, 8777, 8810, 8843, 8963, 8995, 9028, 9061, 9210, 9244, 9277], 'completed_component_merges': [8899, 9117, 9326], 'component_relations': [8918, 9136, 9137]}
+AUDIT {'finite_path_proofs': 43, 'relation_slot': 2, 'relation_tangent': 39, 'relation_difference': 3, 'relation_addition': 9, 'relation_repeat': 5, 'relation_group': 1, 'relation_cancellation': 1, 'literal_merger_proofs': 4, 'constructor_transition_proofs': 19}

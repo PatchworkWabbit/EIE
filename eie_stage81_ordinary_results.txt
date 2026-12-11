@@ -1,0 +1,8 @@
+SLICE 8 8897 {'paths': 7, 'drawn_paths': 2, 'distinct_ordered_shapes': 2, 'rotation_classes': 1, 'same_shape_links': 0, 'rotated_shape_links': 1, 'symbolic_trials': 1} {'missions': 0, 'owners': 0, 'peer_recalls': 0, 'returns': 0, 'indexed': 0, 'new_paths': 0, 'by_role': {}, 'pending_index': 0}
+SLICE 16 34807 {'paths': 10, 'drawn_paths': 4, 'distinct_ordered_shapes': 4, 'rotation_classes': 1, 'same_shape_links': 0, 'rotated_shape_links': 3, 'symbolic_trials': 4} {'missions': 0, 'owners': 0, 'peer_recalls': 0, 'returns': 0, 'indexed': 0, 'new_paths': 0, 'by_role': {}, 'pending_index': 0}
+SLICE 24 61478 {'paths': 15, 'drawn_paths': 9, 'distinct_ordered_shapes': 5, 'rotation_classes': 2, 'same_shape_links': 4, 'rotated_shape_links': 3, 'symbolic_trials': 20} {'missions': 1, 'owners': 1, 'peer_recalls': 0, 'returns': 1, 'indexed': 1, 'new_paths': 1, 'by_role': {'hI': 1}, 'pending_index': 0}
+SLICE 32 130852 {'paths': 28, 'drawn_paths': 21, 'distinct_ordered_shapes': 8, 'rotation_classes': 3, 'same_shape_links': 13, 'rotated_shape_links': 9, 'symbolic_trials': 76} {'missions': 3, 'owners': 1, 'peer_recalls': 0, 'returns': 3, 'indexed': 2, 'new_paths': 3, 'by_role': {'hI': 1, 'rI': 1, 'S': 1}, 'pending_index': 0}
+ORDINARY AUDIT {'paths': 28, 'drawn_paths': 21, 'distinct_ordered_shapes': 8, 'rotation_classes': 3, 'same_shape_links': 13, 'rotated_shape_links': 9, 'symbolic_trials': 76}
+PASS all five core links and role coverage
+PASS ordinary independent mathematical audit
+PASS ordinary deterministic replay and shape reconstruction

@@ -1,0 +1,35 @@
+records 132312 queue 46 master False
+38809 ('recursive-merge', (1, 5)) shape 245 slots 2 free 2 ready True route None recipe 'I' already witnessed True exact capacity True
+39865 ('earned-turn', 312) shape 245 slots 2 free 2 ready True route None recipe 'SIII' already witnessed True exact capacity None
+62083 ('earned-turn', 5) shape 245 slots 2 free 2 ready True route None recipe 'IIIII' already witnessed True exact capacity None
+62158 ('recursive-merge', (5, 5, 5, 5, 5)) shape 33417 slots 5 free 5 ready True route None recipe 'IIIII' already witnessed True exact capacity True
+63760 ('earned-turn', 5) shape 245 slots 2 free 2 ready True route None recipe 'III' already witnessed True exact capacity None
+63779 ('recursive-merge', (5, 5, 5, 312)) shape 33448 slots 4 free 4 ready True route None recipe 'IIIS' already witnessed True exact capacity True
+65040 ('earned-turn', 5) shape 245 slots 2 free 2 ready True route None recipe 'IIII' already witnessed True exact capacity None
+65061 ('recursive-merge', (5, 5, 5, 5, 312)) shape 33476 slots 5 free 5 ready True route None recipe 'IIIIS' already witnessed True exact capacity True
+66158 ('earned-turn', 1741) shape 245 slots 2 free 2 ready True route None recipe 'ISIIII' already witnessed False exact capacity None
+67433 ('earned-turn', 1741) shape 245 slots 2 free 2 ready True route None recipe 'ISII' already witnessed False exact capacity None
+67506 ('recursive-merge', (1, 5, 5, 5)) shape 286 slots 4 free 4 ready True route None recipe 'III' already witnessed True exact capacity True
+69038 ('earned-turn', 1741) shape 245 slots 2 free 2 ready True route None recipe 'ISIII' already witnessed False exact capacity None
+70170 ('earned-turn', 9) shape 245 slots 2 free 2 ready True route None recipe 'IIIIII' already witnessed False exact capacity None
+71374 ('earned-turn', 9) shape 245 slots 2 free 2 ready True route None recipe 'IIII' already witnessed True exact capacity None
+72964 ('earned-turn', 9) shape 245 slots 2 free 2 ready True route None recipe 'IIIII' already witnessed True exact capacity None
+72979 ('recursive-merge', (1, 312)) shape 8899 slots 2 free 2 ready True route None recipe 'S' already witnessed True exact capacity True
+74323 ('earned-turn', 11226) shape 245 slots 2 free 2 ready True route None recipe 'IISIIII' already witnessed False exact capacity None
+74338 ('recursive-merge', (312, 5)) shape 61834 slots 2 free 2 ready True route None recipe 'SI' already witnessed True exact capacity True
+75420 ('earned-turn', 11226) shape 245 slots 2 free 2 ready True route None recipe 'IISII' already witnessed False exact capacity None
+75443 ('recursive-merge', (5, 5, 5, 5, 312, 5)) shape 61855 slots 6 free 6 ready True route None recipe 'IIIISI' already witnessed True exact capacity True
+76440 ('earned-turn', 11226) shape 245 slots 2 free 2 ready True route None recipe 'IISIII' already witnessed False exact capacity None
+77426 ('earned-turn', 18) shape 245 slots 2 free 2 ready True route None recipe 'IIIIIII' already witnessed False exact capacity None
+78453 ('earned-turn', 18) shape 245 slots 2 free 2 ready True route None recipe 'IIIII' already witnessed True exact capacity None
+79337 ('earned-turn', 18) shape 245 slots 2 free 2 ready True route None recipe 'IIIIII' already witnessed False exact capacity None
+queue types Counter({'ordinary': 18, 'earned-turn': 16, 'recursive-merge': 8, 'recursive-path': 4})
+merge pending reader 38809 [15,[1,5]] proof None
+merge pending reader 70185 [15,[1,5]] proof None
+merge pending reader 62158 [15,[5,5,5,5,5]] proof None
+merge pending reader 63779 [15,[5,5,5,312]] proof None
+merge pending reader 65061 [15,[5,5,5,5,312]] proof None
+merge pending reader 67506 [15,[1,5,5,5]] proof None
+merge pending reader 72979 [15,[1,312]] proof None
+merge pending reader 74338 [15,[312,5]] proof None
+merge pending reader 75443 [15,[5,5,5,5,312,5]] proof None

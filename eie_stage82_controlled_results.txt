@@ -1,0 +1,4 @@
+CONTROLLED checkpoint 9015 9033 9035 9056 main spring {'path': 9033, 'origin': '0+', 'turned': True, 'previous': 9035, 'spring': 9027}
+CONTINUATION 61406 owner 9015 previous 9035 prior return 9056 new return 61443
+PASS controlled independent math audit
+CONTROLLED {'owners_with_checkpoints': 1, 'checkpoint_refs': 2, 'resumed_bindings': 1, 'returned_continuations': 1, 'resumed_owners': 1, 'recovery_pending': 0, 'recovered': 0, 'scope': 'existing learning owners, verified return references, no new counters or mathematical rules'}

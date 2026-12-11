@@ -1,0 +1,11 @@
+PASS historical Stage 77 prefix
+SLICE 8 8894 paths 7 turn uses 0 pending 0 merge {'ordered_requests': 1, 'requesting_workspaces': 1, 'delivered': [(436, 457)], 'pending': 0, 'shared_completed_keys': 0}
+SLICE 16 33393 paths 10 turn uses 0 pending 0 merge {'ordered_requests': 4, 'requesting_workspaces': 5, 'delivered': [(436, 457), (9040, 10231), (10204, 13836), (11407, 457)], 'pending': 1, 'shared_completed_keys': 1}
+SLICE 24 61829 paths 14 turn uses 0 pending 6 merge {'ordered_requests': 6, 'requesting_workspaces': 8, 'delivered': [(436, 457), (9040, 10231), (10204, 13836), (11329, 457), (11407, 457)], 'pending': 3, 'shared_completed_keys': 1}
+SLICE 32 132312 paths 25 turn uses 5 pending 16 merge {'ordered_requests': 13, 'requesting_workspaces': 19, 'delivered': [(436, 457), (9040, 10231), (10204, 13836), (11329, 457), (11407, 457), (13811, 62210), (36413, 73027), (37682, 62210), (62189, 62210), (73002, 73027)], 'pending': 9, 'shared_completed_keys': 3}
+PASS all five foundational and earned role links
+PASS independent mathematical proof audit
+AUDIT {'finite_path_proofs': 25, 'relation_slot': 8, 'relation_tangent': 22, 'relation_difference': 7, 'relation_addition': 17, 'relation_repeat': 10, 'relation_group': 3, 'literal_merger_proofs': 5, 'literal_splitter_proofs': 2, 'constructor_transition_proofs': 22}
+PASS full ordinary deterministic replay
+PASS renamed-file identity
+FINAL 132312 25 354 {'roles': {'full_turn': {'role': 23, 'prefix': 22, 'recipe': 'IIII', 'cycle': 22, 'proof': [4, 8, 17, 21]}, 'hI': {'role': 218, 'prefix': 9, 'recipe': 'II', 'cycle': 22, 'proof': [4, 8]}, 'rI': {'role': 219, 'prefix': 18, 'recipe': 'III', 'cycle': 22, 'proof': [4, 8, 17]}}, 'executions': [65090, 67533, 71460, 77446, 79373], 'pending_trials': [39865, 62083, 63760, 65040, 66158, 67433, 69038, 70170, 71374, 72964, 74323, 75420, 76440, 77426, 78453, 79337]}

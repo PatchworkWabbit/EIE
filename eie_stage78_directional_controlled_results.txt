@@ -1,0 +1,29 @@
+PASS separate requester shares exact turn proof 8935 8969 8956
+TURN hI 'SISIII' (1, 1, 0) -> (1, 1, 2) proof 8956 slot 243
+TURN rI 'SISIII' (1, 1, 0) -> (1, 1, 3) proof 9011 slot 243
+TURN full_turn 'SISIII' (1, 1, 0) -> (1, 1, 0) proof 9043 slot 243
+TURN hI 'SIS' (1, 1, 1) -> (1, 1, 3) proof 9089 slot 243
+TURN rI 'SIS' (1, 1, 1) -> (1, 1, 0) proof 9119 slot 243
+TURN full_turn 'SIS' (1, 1, 1) -> (1, 1, 1) proof 9149 slot 243
+TURN hI 'SISI' (1, 1, 2) -> (1, 1, 0) proof 9179 slot 243
+TURN rI 'SISI' (1, 1, 2) -> (1, 1, 1) proof 9209 slot 243
+TURN full_turn 'SISI' (1, 1, 2) -> (1, 1, 2) proof 9239 slot 243
+TURN hI 'SISII' (1, 1, 3) -> (1, 1, 1) proof 9269 slot 243
+TURN rI 'SISII' (1, 1, 3) -> (1, 1, 2) proof 9299 slot 243
+TURN full_turn 'SISII' (1, 1, 3) -> (1, 1, 3) proof 9329 slot 243
+TURN hI '' (0, 0, 0) -> (0, 0, 2) proof 9359 slot 243
+TURN rI '' (0, 0, 0) -> (0, 0, 3) proof 9389 slot 243
+TURN full_turn '' (0, 0, 0) -> (0, 0, 0) proof 9419 slot 243
+TURN hI 'I' (0, 0, 1) -> (0, 0, 3) proof 9449 slot 243
+TURN rI 'I' (0, 0, 1) -> (0, 0, 0) proof 9479 slot 243
+TURN full_turn 'I' (0, 0, 1) -> (0, 0, 1) proof 9511 slot 243
+TURN hI 'II' (0, 0, 2) -> (0, 0, 0) proof 9545 slot 243
+TURN rI 'II' (0, 0, 2) -> (0, 0, 1) proof 9575 slot 243
+TURN full_turn 'II' (0, 0, 2) -> (0, 0, 2) proof 9607 slot 243
+TURN hI 'III' (0, 0, 3) -> (0, 0, 1) proof 9641 slot 243
+TURN rI 'III' (0, 0, 3) -> (0, 0, 2) proof 9671 slot 243
+TURN full_turn 'III' (0, 0, 3) -> (0, 0, 3) proof 9703 slot 243
+PASS all 24 mixed-coordinate and oriented-zero cases
+PASS S after rI 9007 9730 (1, 0, 3)
+PASS independent mathematical proof audit
+CONTROLLED 9752 21 {'roles': {'full_turn': {'role': 23, 'prefix': 22, 'recipe': 'IIII', 'cycle': 22, 'proof': [4, 8, 17, 21]}, 'hI': {'role': 218, 'prefix': 9, 'recipe': 'II', 'cycle': 22, 'proof': [4, 8]}, 'rI': {'role': 219, 'prefix': 18, 'recipe': 'III', 'cycle': 22, 'proof': [4, 8, 17]}}, 'executions': [8956, 9011, 9043, 9089, 9119, 9149, 9179, 9209, 9239, 9269, 9299, 9329, 9359, 9389, 9419, 9449, 9479, 9511, 9545, 9575, 9607, 9641, 9671, 9703], 'pending_trials': []}

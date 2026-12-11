@@ -1,0 +1,3 @@
+PASS Stage 80 historical prefix
+UPGRADE {'paths': 10, 'drawn_paths': 4, 'distinct_ordered_shapes': 4, 'rotation_classes': 1, 'same_shape_links': 0, 'rotated_shape_links': 3, 'symbolic_trials': 3}
+PASS upgraded historical prefix replay

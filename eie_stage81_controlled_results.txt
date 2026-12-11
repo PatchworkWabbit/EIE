@@ -1,0 +1,5 @@
+CONTROLLED PATHS {'SIS': 8902, 'ISIS': 8909, 'IISIS': 8919, 'IIISIS': 8928, 'SISII': 8934, 'SSIIS': 8947, 'S': 315, 'SIIS': 8953, 'ISIIIS': 8961}
+SHAPE SLOT TRIAL 9077 [{'holder': 246, 'scope': 248, 'name': 'holder#246', 'display': 'shape#8902', 'state': 'bound', 'resource': 8902, 'phase': 'exploration', 'path_symbol_mode': True, 'shape_path_reference': 8902}, {'holder': 247, 'scope': 248, 'name': 'holder#247', 'display': 'shape#8909', 'state': 'bound', 'resource': 8909, 'phase': 'exploration', 'path_symbol_mode': True, 'shape_path_reference': 8909}]
+PASS shape-backed operand continuation 8902 hI 8934 S 9142 witnesses 9115 9144 trials 9098 9128
+CONTROLLED AUDIT {'paths': 30, 'drawn_paths': 25, 'distinct_ordered_shapes': 13, 'rotation_classes': 7, 'same_shape_links': 12, 'rotated_shape_links': 11, 'symbolic_trials': 4}
+PASS controlled independent math audit

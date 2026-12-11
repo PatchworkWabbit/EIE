@@ -1,0 +1,6 @@
+Initial 8900 {'recipe': 'SSS', 'state': ['0+', '111', '', '', ''], 'parent': 8896, 'action': 'S', 'cancelled': False, 'execution': 8899}
+Half-turn trial 8937 witness 8960 path 8955 {'recipe': 'SSSII', 'state': ['-0', '111', '', '', ''], 'parent': 8952, 'action': 'I', 'cancelled': False, 'execution': 8954}
+Step trial 8973 witness 8990 path 8987 {'recipe': 'SSSIIS', 'state': ['-0', '11', '', '', ''], 'parent': 8955, 'action': 'S', 'cancelled': True, 'execution': 8986}
+Turn evidence {'workspace_record': 8948, 'workspace_role': 218, 'workspace_pattern': 9, 'workspace_mirror': 8959, 'workspace_input': [8900], 'workspace_outputs': [8955], 'workspace_route': None, 'workspace_actions': [8949, 8951, 8954, 8957, 8958], 'workspace_slots': [243], 'workspace_evidence': [22, 9, 4, 8], 'master_identity': 2, 'turn_cycle': 22, 'turn_prefix': 9, 'turn_role': 218, 'turn_source': 8900, 'turn_anchor': 8900, 'turn_path': 8955, 'turn_execution_chain': [8951, 8954], 'turn_origin_chain': [4, 8], 'turn_trial': 8937, 'turn_owner': 243, 'kind': 'earned directional shortcut; expanded original I proof'}
+PASS exact SSS hI S via earned workspace execution; both shape applications verified
+PASS directional verifier and independent mathematical audit

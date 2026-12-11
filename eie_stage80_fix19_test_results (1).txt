@@ -1,0 +1,14 @@
+SLICE 8 8896 paths 7 roles 60 missions {'missions': 0, 'owners': 0, 'peer_recalls': 0, 'returns': 0, 'indexed': 0, 'new_paths': 0, 'by_role': {}, 'pending_index': 0}
+SLICE 16 34806 paths 10 roles 176 missions {'missions': 0, 'owners': 0, 'peer_recalls': 0, 'returns': 0, 'indexed': 0, 'new_paths': 0, 'by_role': {}, 'pending_index': 0}
+SLICE 24 61477 paths 15 roles 237 missions {'missions': 1, 'owners': 1, 'peer_recalls': 0, 'returns': 1, 'indexed': 1, 'new_paths': 1, 'by_role': {'hI': 1}, 'pending_index': 0}
+SLICE 32 130851 paths 28 roles 352 missions {'missions': 3, 'owners': 1, 'peer_recalls': 0, 'returns': 3, 'indexed': 2, 'new_paths': 3, 'by_role': {'hI': 1, 'rI': 1, 'S': 1}, 'pending_index': 0}
+SLICE 40 222735 paths 35 roles 455 missions {'missions': 7, 'owners': 3, 'peer_recalls': 2, 'returns': 7, 'indexed': 4, 'new_paths': 4, 'by_role': {'I': 1, 'hI': 4, 'rI': 1, 'S': 1}, 'pending_index': 0}
+PASS all five foundational and earned role links
+PASS independent mathematical proof audit
+AUDIT {'finite_path_proofs': 35, 'relation_slot': 10, 'relation_tangent': 32, 'relation_difference': 8, 'relation_addition': 20, 'relation_repeat': 12, 'relation_group': 4, 'literal_merger_proofs': 14, 'literal_splitter_proofs': 5, 'constructor_transition_proofs': 73}
+MISSION 34936 34916 S II SII peer None return 34957
+INHERITED MISSION RETURNS 2 [(141233, 141192, 34957), (141267, 141193, 34957)]
+DISTINCT MISSION OWNERS 3 learning owners 3
+MISSION AUDIT (7, 2)
+PASS full deterministic replay
+FINAL 222735 35 455 {'missions': 7, 'owners': 3, 'peer_recalls': 2, 'returns': 7, 'indexed': 4, 'new_paths': 4, 'by_role': {'I': 1, 'hI': 4, 'rI': 1, 'S': 1}, 'pending_index': 0}

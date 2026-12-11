@@ -1,0 +1,11 @@
+PASS historical Stage 75 prefix
+SLICE 8 8606 paths 7 {'component_trials': [], 'executed_component_uses': [], 'completed_component_merges': [], 'component_relations': []}
+SLICE 16 32625 paths 10 {'component_trials': [], 'executed_component_uses': [], 'completed_component_merges': [], 'component_relations': []}
+SLICE 24 59328 paths 14 {'component_trials': [], 'executed_component_uses': [], 'completed_component_merges': [], 'component_relations': []}
+SLICE 32 126912 paths 25 {'component_trials': [], 'executed_component_uses': [], 'completed_component_merges': [], 'component_relations': []}
+PASS all core definitions and earned role links
+AUDIT {'finite_path_proofs': 25, 'relation_slot': 8, 'relation_tangent': 22, 'relation_difference': 7, 'relation_addition': 17, 'relation_repeat': 10, 'relation_group': 3, 'literal_merger_proofs': 7, 'literal_splitter_proofs': 2, 'constructor_transition_proofs': 29}
+PASS independent mathematical proof audit
+PASS full deterministic replay
+PASS renamed-file identity
+FINAL 126912 25 341 {'component_trials': [], 'executed_component_uses': [], 'completed_component_merges': [], 'component_relations': []}
