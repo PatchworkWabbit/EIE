@@ -1,0 +1,22 @@
+PASS historical Stage 72 prefix
+SLICE 8 8603 paths 7 shortcuts 0 fills 0 expansions 0
+SLICE 16 32622 paths 10 shortcuts 0 fills 0 expansions 0
+SLICE 24 59325 paths 14 shortcuts 0 fills 0 expansions 0
+SLICE 32 125201 paths 24 shortcuts 3 fills 0 expansions 3
+PASS all core definitions and earned role links
+SHORTCUT 59554 39513 counter None expanded 5 compact 5 actual allocated 3 expanded capacity ready True
+SHORTCUT 63475 62296 counter None expanded 5 compact 5 actual allocated 3 expanded capacity ready True
+SHORTCUT 68353 67978 counter None expanded 5 compact 5 actual allocated 3 expanded capacity ready True
+PASS ordinary witnessed shortcut execution
+EARLY 0
+EXPANSION 59585 59554
+EXPANSION 63506 63475
+EXPANSION 68384 68353
+AUDIT {'finite_path_proofs': 24, 'relation_slot': 8, 'relation_tangent': 21, 'relation_difference': 7, 'relation_addition': 17, 'relation_repeat': 10, 'relation_group': 3, 'literal_merger_proofs': 7, 'literal_splitter_proofs': 2, 'constructor_transition_proofs': 29}
+PASS independent mathematical proof audit
+PASS live and exact routes retained
+PASS full deterministic replay
+FINAL 125201 24 340
+CONTROLLED 125206 125217 [5, None, 5] [5, 179, 5]
+PASS controlled witnessed unknown assignment preserving original partial trial
+PASS renamed build identity

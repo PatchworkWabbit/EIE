@@ -1,0 +1,144 @@
+PASS historical Stage 74 prefix at eight units
+Traceback (most recent call last):
+  File "/mnt/data/eie_stage75_fix19bc_test.py", line 16, in <module>
+    e.event('ordered',[8]);v=e.mixed_shortcuts_view();print('SLICE',n,len(e.records),'paths',len(e.paths),v,flush=True)
+    ~~~~~~~^^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 9850, in event
+    if command!='mixed-shortcuts-enable':return super().event(command,args)
+                                                ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 9693, in event
+    if command!='reciprocal-upgrades-enable':return super().event(command,args)
+                                                    ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 9529, in event
+    if command!='mixed-order-enable':return super().event(command,args)
+                                            ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 9494, in event
+    if command!='z0-restoration-enable':return super().event(command,args)
+                                               ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 9417, in event
+    if command!='emerged-function-reuse-enable':return super().event(command,args)
+                                                       ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 9325, in event
+    if command!='four-plane-workspace-enable':return super().event(command,args)
+                                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 9152, in event
+    if command!='recursive-workspace-enable':return super().event(command,args)
+                                                    ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 8990, in event
+    if command!='expression-import-enable':return super().event(command,args)
+                                                  ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 8865, in event
+    if command!='symbolic-wabbits-enable':return super().event(command,args)
+                                                 ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 8771, in event
+    if command!='zero-holder-enable':return super().event(command,args)
+                                            ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 8658, in event
+    if command!='unassigned-slots-enable':return super().event(command,args)
+                                                 ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 8569, in event
+    if command!='witnessed-operand-enable':return super().event(command,args)
+                                                  ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 8177, in event
+    if command!='execution-recovery-enable':return super().event(command,args)
+                                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 8054, in event
+    if command!='zn-inheritance-enable':return super().event(command,args)
+                                               ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 7951, in event
+    if command!='master-update-enable':return super().event(command,args)
+                                              ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 7822, in event
+    if command!='local-pre-return-enable':return super().event(command,args)
+                                                 ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 7667, in event
+    if command!='recursive-merger-enable':return super().event(command,args)
+                                                 ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 7523, in event
+    if command!='recursive-splitter-enable':return super().event(command,args)
+                                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 7391, in event
+    if command!='operational-reuse-enable':return super().event(command,args)
+                                                  ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 7274, in event
+    if command!='core-definitions-enable':return super().event(command,args)
+                                                 ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 7102, in event
+    if command!='typed-execution-enable':return super().event(command,args)
+                                                ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 6987, in event
+    if command!='shared-location-enable':return super().event(command,args)
+                                                ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 6906, in event
+    if command!='directional-spring-enable':return super().event(command,args)
+                                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 6811, in event
+    if command!='constructor-enable':return super().event(command,args)
+                                            ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 6677, in event
+    if command!='birth-inheritance-enable':return super().event(command,args)
+                                                  ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 6427, in event
+    return super().event(command,args)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 6255, in event
+    if command!='universal-learning-enable':return super().event(command,args)
+                                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 6053, in event
+    if command!='coordinate-first-enable':return super().event(command,args)
+                                                 ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 5132, in event
+    else:super().event(command,args)
+         ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 2656, in event
+    super().event(command,args)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 2561, in event
+    if command=='ordered':self.ordered(args[0])
+                          ~~~~~~~~~~~~^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 1046, in ordered
+    if self.ordered_lane=='cycle':self._cycle_tick()
+                                  ~~~~~~~~~~~~~~~~^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 2709, in _cycle_tick
+    super()._cycle_tick()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 2314, in _cycle_tick
+    if r['data']['kind']=='orientation_visit':self._shape_orientation(r['gid'])
+                                              ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 2536, in _shape_orientation
+    self._workspace_pass(local_paths=True)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 6354, in _workspace_pass
+    return Stage43Engine._workspace_pass(self,local_paths=local_paths)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 3806, in _workspace_pass
+    for g in action_paths:super()._workspace_pass(local_paths=True)
+                          ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 2767, in _workspace_pass
+    super()._workspace_pass(local_paths)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 2652, in _workspace_pass
+    super()._workspace_pass(local_paths)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 2521, in _workspace_pass
+    if self.role_enabled:self.role_work(1)
+                         ~~~~~~~~~~~~~~^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 3142, in role_work
+    if not self._seed_role_expression(g):self.role_seed_pending.append(g)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 3589, in _seed_role_expression
+    if not super()._seed_role_expression(g):return False
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 3332, in _seed_role_expression
+    if not super()._seed_role_expression(g):return False
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 3115, in _seed_role_expression
+    trial=self._shape_candidate(shape,list(config),source_visit=self.source_visit,
+        role_seed_application=g,role_seed_witness=w,
+        role_seed_scope='exact recorded role and inputs; inherited earned capacity')
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 9906, in _shape_candidate
+    if self.mixed_shortcuts_enabled:self._partial_watch(trial)
+                                    ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/mnt/data/eie_foundation_v0_6_stage75_mixed_shortcuts.py", line 9861, in _partial_watch
+    limit=min(len(seq),d.get('symbolic_needed_capacity',known[-1]+1))
+TypeError: '<' not supported between instances of 'NoneType' and 'int'

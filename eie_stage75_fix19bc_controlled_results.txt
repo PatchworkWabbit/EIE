@@ -1,0 +1,15 @@
+PASS occupied real wider earned workspaces
+HELD 4
+PASS reused original shortcut despite wider workspace contention
+CONTENTION 125322 origin 59555 witness 39514 actual 3 expanded 5
+EXPANSION LINKS [(125322, 59586)]
+PASS original known operand/unknown operation registered
+NEW EVIDENCE 125537 pending [125537]
+PASS later actual path witness requeues previously processed original trial
+PASS upgrade-driven unknown operation fill through original nested evaluator
+FILL 125502 125614 witness 125537 same slots [237, 238] input 125490 operation 315
+PASS controlled tests complete
+PASS compact shortcut has original witnessed closure result
+PASS compact shortcut occupies one holder in distinct expression
+PASS single-slot shortcut participates in subsequent witnessed operation
+SINGLE_SLOT 125323 shortcut 125322 boundary 125342 outer 125656 reduction 125673 consumer 125773 result 125642

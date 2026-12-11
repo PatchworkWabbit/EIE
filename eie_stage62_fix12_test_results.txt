@@ -1,0 +1,22 @@
+initial records 1843
+initial integrity {"build": "EIE-foundation-v0.6-stage62-archive-recovery", "archive": "/tmp/tmprltmbunn/archive.json", "count": 1843, "head": "6e53f8c257a962a6b3ee8c30ca67e40043f27052f1eed88c8845c258602541c8", "lock_present": false, "sidecars": {"characters": {"state": "current", "count": 1843, "imprints": 28396}, "discoveries": {"state": "current", "count": 1843, "imprints": 10694}}, "checkpoint_count": 1843}
+PASS JSON and both SQLite sidecars with deep integrity
+PASS exact reload
+PASS concurrent save excluded
+PASS concurrent startup sync excluded
+PASS separate process interrupted after JSON commit before SQLite sync
+interrupted integrity {"build": "EIE-foundation-v0.6-stage62-archive-recovery", "archive": "/tmp/tmprltmbunn/archive.json", "count": 3183, "head": "5e67de8dff7ad50f00d87a023ee16dd9044abc5de522b812fe492f4f0fc18ba1", "lock_present": true, "sidecars": {"characters": {"state": "lagging", "count": 1843, "imprints": 28396}, "discoveries": {"state": "lagging", "count": 1843, "imprints": 10694}}, "checkpoint_count": 3183}
+PASS stale lock retained and sidecar lag diagnosed
+PASS interrupted lock not automatically removed
+recovered integrity {"build": "EIE-foundation-v0.6-stage62-archive-recovery", "archive": "/tmp/tmprltmbunn/archive.json", "count": 3183, "head": "5e67de8dff7ad50f00d87a023ee16dd9044abc5de522b812fe492f4f0fc18ba1", "lock_present": false, "sidecars": {"characters": {"state": "current", "count": 3183, "imprints": 49083}, "discoveries": {"state": "current", "count": 3183, "imprints": 18483}}, "checkpoint_count": 3183}
+PASS resync exact committed history after verified stopped writer
+PASS older checkpoint accepted as valid prefix
+PASS missing raw record rejected by normal load
+PASS missing path restored from surviving witnesses and independently replayed
+PASS separate recovery export exact identity and original clocks
+PASS conflicting sidecar blocks save before JSON changes
+PASS conflict preserved committed head
+final tested committed records 3183
+PASS renamed build identity
+PASS Stage 61/62 identical structural discovery stream through five work units
+PASS all five foundational connections retained

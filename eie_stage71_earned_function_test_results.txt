@@ -1,0 +1,33 @@
+PASS Stage 70 historical prefix (8 units)
+SLICE 8 8601 paths 7 generic trials 1
+SLICE 16 32620 paths 10 generic trials 6
+SLICE 24 56974 paths 14 generic trials 8
+SLICE 32 120398 paths 25 generic trials 18
+PASS ordinary automatic witness admission
+APPLICATION 404 5 179 I [1] [5] 420
+APPLICATION 8722 9 179 I [5] [9] 8738
+APPLICATION 9918 18 179 I [9] [18] 9934
+APPLICATION 11116 22 179 I [18] [22] 11132
+APPLICATION 12352 303 312 S [1] [303] 12368
+APPLICATION 13437 448 15 merge [5, 5] [9] 13455
+APPLICATION 32950 422 365 boundary [405] [5] 32966
+APPLICATION 34210 472 365 boundary [363] [9] 34226
+APPLICATION 62875 1124 923 self:structure:fragment:primitive-transition:76aa854773656c40 [9, 18] [17] 62893
+APPLICATION 63900 1125 923 self:structure:fragment:primitive-transition:76aa854773656c40 [18, 22] [21] 63918
+APPLICATION 64990 1132 938 self:structure:association-return-release:c23dcd6d007d5407 [310] [310] 65006
+APPLICATION 66276 1133 938 self:structure:association-return-release:c23dcd6d007d5407 [309] [309] 66292
+APPLICATION 67248 1134 938 self:structure:association-return-release:c23dcd6d007d5407 [179] [179] 67264
+APPLICATION 68112 1135 938 self:structure:association-return-release:c23dcd6d007d5407 [733] [733] 68128
+APPLICATION 69047 1136 938 self:structure:association-return-release:c23dcd6d007d5407 [735] [735] 69063
+APPLICATION 70046 1137 938 self:structure:association-return-release:c23dcd6d007d5407 [736] [736] 70062
+APPLICATION 71248 1138 938 self:structure:association-return-release:c23dcd6d007d5407 [737] [737] 71264
+APPLICATION 72455 1139 938 self:structure:association-return-release:c23dcd6d007d5407 [738] [738] 72471
+PASS ordinary non-core witnessed function reuse without name-specific admission
+PASS newly arrived non-core witness used after activation
+LATE [(32950, 422, 365, 'boundary'), (34210, 472, 365, 'boundary'), (62875, 1124, 923, 'self:structure:fragment:primitive-transition:76aa854773656c40'), (63900, 1125, 923, 'self:structure:fragment:primitive-transition:76aa854773656c40'), (64990, 1132, 938, 'self:structure:association-return-release:c23dcd6d007d5407'), (66276, 1133, 938, 'self:structure:association-return-release:c23dcd6d007d5407'), (67248, 1134, 938, 'self:structure:association-return-release:c23dcd6d007d5407'), (68112, 1135, 938, 'self:structure:association-return-release:c23dcd6d007d5407'), (69047, 1136, 938, 'self:structure:association-return-release:c23dcd6d007d5407'), (70046, 1137, 938, 'self:structure:association-return-release:c23dcd6d007d5407'), (71248, 1138, 938, 'self:structure:association-return-release:c23dcd6d007d5407'), (72455, 1139, 938, 'self:structure:association-return-release:c23dcd6d007d5407')]
+PASS all five definitions and earned role links retained
+AUDIT {'finite_path_proofs': 25, 'relation_slot': 8, 'relation_tangent': 22, 'relation_difference': 7, 'relation_addition': 17, 'relation_repeat': 10, 'relation_group': 3, 'literal_merger_proofs': 9, 'literal_splitter_proofs': 1, 'constructor_transition_proofs': 36}
+PASS independent mathematical proof audit
+PASS full deterministic replay
+PASS renamed build identity
+FINAL 120398 roles 349 paths 25 generic 18 noncore 12 late 12

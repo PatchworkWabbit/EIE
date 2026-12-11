@@ -1,0 +1,4 @@
+AVAILABLE [(7744, 5), (7803, 5), (12596, 6), (19131, 7), (274, 4), (7775, 4), (19047, 4), (19074, 4), (19101, 4), (251, 3), (4450, 3), (18980, 3), (19002, 3), (19024, 3), (233, 2), (327, 2), (1563, 2), (12575, 2), (16371, 2), (21443, 2)]
+EXCESS OPTIONS [(12596, 6), (19131, 7)]
+PASS controlled excess capacity stays unassigned
+EXCESS RECEIPT {"expression_witness": 12561, "expression_resources": [12537, 12539, 1, 12561, 12537], "expression_holders": [12590, 12591, 12592, 12593, 12594], "expression_shape": 12596, "expression_trial": 97993, "expression_prior": null, "needed_capacity": 5, "earned_available_capacity": 6, "imported_positions": 5, "pending_positions": [], "spare_capacity": 1, "position_kinds": ["operand", "operation", "operand", "relation", "operand"], "kind": "existing witnessed binary expression import; equality notation only; not new proof", "status": "complete association"}

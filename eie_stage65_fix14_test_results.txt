@@ -1,0 +1,21 @@
+PASS historical Stage 64 structural equivalence (8 units)
+SLICE 8 7282 7 {"build": "EIE-foundation-v0.6-stage65-unassigned-slots", "enabled": true, "earned_holders": 11, "unassigned": 11, "assigned": 0, "five_slot_shapes": [], "explicit_trial_states": 2, "partial_trials": 0, "scope": "existing earned holder identities; u is not a numerical resource; no operator or equality denotation supplied"}
+PASS 8-unit JSON/checkpoint exact reload and holder view
+SLICE 16 28291 10 {"build": "EIE-foundation-v0.6-stage65-unassigned-slots", "enabled": true, "earned_holders": 16, "unassigned": 16, "assigned": 0, "five_slot_shapes": [], "explicit_trial_states": 26, "partial_trials": 1, "scope": "existing earned holder identities; u is not a numerical resource; no operator or equality denotation supplied"}
+SLICE 24 43142 14 {"build": "EIE-foundation-v0.6-stage65-unassigned-slots", "enabled": true, "earned_holders": 31, "unassigned": 31, "assigned": 0, "five_slot_shapes": [28315, 28374], "explicit_trial_states": 47, "partial_trials": 5, "scope": "existing earned holder identities; u is not a numerical resource; no operator or equality denotation supplied"}
+SLICE 32 86160 25 {"build": "EIE-foundation-v0.6-stage65-unassigned-slots", "enabled": true, "earned_holders": 71, "unassigned": 71, "assigned": 0, "five_slot_shapes": [28315, 28374], "explicit_trial_states": 97, "partial_trials": 9, "scope": "existing earned holder identities; u is not a numerical resource; no operator or equality denotation supplied"}
+PASS natural partial trial retains explicit u positions
+PASS natural bind, return and release preserve holder/source identities
+LIFECYCLE 959 returns 959 releases 959 transformed returns 33
+PASS five core definitions and all earned role connections retained
+PASS previous live primitive and recursive splitter routes still execute naturally
+PASS independent mathematical proof audit
+AUDIT {"finite_path_proofs": 25, "relation_slot": 8, "relation_tangent": 22, "relation_difference": 7, "relation_addition": 17, "relation_repeat": 10, "relation_group": 3, "literal_merger_proofs": 9, "literal_splitter_proofs": 1, "constructor_transition_proofs": 36}
+PASS complete ordinary replay and reconstructed holder state
+PASS five distinct existing earned holders initially free
+PASS read-only holder diagnostics
+PASS controlled all five positions bind/return/release path, role or relation; actual zero is bound, active overwrite rejected
+PASS same holder rebound, historical records unchanged
+PASS controlled partial five-position trial normalizes u/None/blank-address without treating the root zero path as blank
+PASS renamed file identity
+CONTROLLED SHAPE 28315 slots [28310, 28311, 28312, 28313, 28314] partial trial 86189

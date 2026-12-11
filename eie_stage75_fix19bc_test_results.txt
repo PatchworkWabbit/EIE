@@ -1,0 +1,17 @@
+PASS historical Stage 74 prefix at eight units
+SLICE 8 8605 paths 7 {'watched_partial_trials': 0, 'upgrade_opportunities': 0, 'pending_upgrades': 0, 'upgrade_fills': [], 'linked_shortcuts': [], 'shortcut_reuses': []}
+SLICE 16 32624 paths 10 {'watched_partial_trials': 0, 'upgrade_opportunities': 0, 'pending_upgrades': 0, 'upgrade_fills': [], 'linked_shortcuts': [], 'shortcut_reuses': []}
+SLICE 24 59327 paths 14 {'watched_partial_trials': 0, 'upgrade_opportunities': 0, 'pending_upgrades': 0, 'upgrade_fills': [], 'linked_shortcuts': [], 'shortcut_reuses': []}
+SLICE 32 126911 paths 25 {'watched_partial_trials': 0, 'upgrade_opportunities': 0, 'pending_upgrades': 0, 'upgrade_fills': [], 'linked_shortcuts': [59556, 59610, 63645, 63699, 68700, 68754], 'shortcut_reuses': [59610, 63699, 68754]}
+PASS all five core and all earned role connections
+PASS live and generic exact admission retained
+PASS proven shortcuts linked to actual role and holder sheets
+REUSE 59610 from 59556 witness 39515 role 39516 actual slots 3 expanded needed 5 expanded available True
+REUSE 63699 from 63645 witness 62463 role 39516 actual slots 3 expanded needed 5 expanded available True
+REUSE 68754 from 68700 witness 68309 role 39516 actual slots 3 expanded needed 5 expanded available True
+PASS ordinary distinct shortcut application
+AUDIT {'finite_path_proofs': 25, 'relation_slot': 8, 'relation_tangent': 22, 'relation_difference': 7, 'relation_addition': 17, 'relation_repeat': 10, 'relation_group': 3, 'literal_merger_proofs': 7, 'literal_splitter_proofs': 2, 'constructor_transition_proofs': 29}
+PASS independent mathematical proof audit
+PASS full ordinary deterministic replay and upgrade reconstruction
+PASS renamed-file identity
+FINAL 126911 25 341 {'watched_partial_trials': 0, 'upgrade_opportunities': 0, 'pending_upgrades': 0, 'upgrade_fills': [], 'linked_shortcuts': [59556, 59610, 63645, 63699, 68700, 68754], 'shortcut_reuses': [59610, 63699, 68754]}

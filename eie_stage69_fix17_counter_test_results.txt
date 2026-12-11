@@ -1,0 +1,10 @@
+SLICE 8 7947 7
+SLICE 16 30244 10
+SLICE 24 53549 14
+SLICE 32 112394 25
+SLICE 40 189531 33
+COUNTER [(30355, 30255, 1, None, False), (121240, 121030, 2, 30355, False)]
+PASS ordinary counter growth with original prefix and character lineage
+COUNTER RECORDS [{'record': 30355, 'shape_witness': 30255, 'applied_role': 13, 'path': 1, 'shape_components': [0], 'shape_slots': [30354], 'segments': [], 'master_identity': 2, 'capacity_resources': [301], 'coordinate_counter': 30255, 'kind': 'earned counter splitter; blank coordinate exploration', 'workspace_counter_parent': None, 'workspace_counter_owner': 30354, 'workspace_prior_slots': []}, {'record': 121240, 'shape_witness': 121030, 'applied_role': 13, 'path': 1, 'shape_components': [0, 0], 'shape_slots': [121238, 121239], 'segments': [], 'master_identity': 2, 'capacity_resources': [301, 36217], 'coordinate_counter': 121030, 'kind': 'earned counter splitter; blank coordinate exploration', 'workspace_counter_parent': 30355, 'workspace_counter_owner': 30354, 'workspace_prior_slots': [30354]}]
+COUNTS {'counter_workspaces': 2, 'recursive_trials': 21, 'continued_imports': 3, 'expanded_workspaces': 21}
+MAX EXPANSION 7

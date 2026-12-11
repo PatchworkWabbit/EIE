@@ -1,0 +1,9 @@
+PASS mixed i0 I SSSSISSSS (4, 4) -> SSSSISSSSI (4, 4) witness 7995
+PASS mixed i0 S SSSSISSSSS (4, 5) -> SSSSISSSSSS (4, 6) witness 8031
+PASS mixed -0 I SSSSISSSSIS (3, 4) -> SSSSISSSSISI (3, 4) witness 8068
+PASS mixed -0 S SSSSISSSSISS (2, 4) -> SSSSISSSSISSS (1, 4) witness 8104
+PASS mixed -i0 I SSSSISSSSII (4, 4) -> SSSSISSSSIII (4, 4) witness 8137
+PASS mixed -i0 S SSSSISSSSIIS (4, 3) -> SSSSISSSSIISS (4, 2) witness 8180
+PASS mixed 0+ I SSSSISSSSIIIS (5, 4) -> SSSSISSSSIIISI (5, 4) witness 8224
+PASS mixed 0+ S SSSSISSSSIIISS (6, 4) -> SSSSISSSSIIISSS (7, 4) witness 8260
+PASS eight mixed-coordinate I/S execution checks, original workspace and returns

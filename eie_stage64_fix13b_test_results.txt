@@ -1,0 +1,16 @@
+PASS Stage 63 historical equivalence at 8 units
+SLICE 8 7281 7 {"build": "EIE-foundation-v0.6-stage64-witnessed-operands", "enabled": true, "offers": 0, "live_primitive_uses": 0, "recursive_split_uses": 0, "scope": "existing reciprocal path/role offers; no asserted mathematical result"}
+SLICE 16 28290 10 {"build": "EIE-foundation-v0.6-stage64-witnessed-operands", "enabled": true, "offers": 9, "live_primitive_uses": 0, "recursive_split_uses": 0, "scope": "existing reciprocal path/role offers; no asserted mathematical result"}
+SLICE 24 43141 14 {"build": "EIE-foundation-v0.6-stage64-witnessed-operands", "enabled": true, "offers": 13, "live_primitive_uses": 0, "recursive_split_uses": 1, "scope": "existing reciprocal path/role offers; no asserted mathematical result"}
+SLICE 32 86159 25 {"build": "EIE-foundation-v0.6-stage64-witnessed-operands", "enabled": true, "offers": 17, "live_primitive_uses": 1, "recursive_split_uses": 1, "scope": "existing reciprocal path/role offers; no asserted mathematical result"}
+PASS earlier reciprocal witnesses, actual paths, original role-only routes and earned slots retained
+PASS both live primitive and recursive splitter execute naturally
+PRIMITIVE 44968 S IS ISS foundational I/S transition executed locally admission 29342
+SPLIT 29975 II ['I', 'I'] admission 9396
+PASS primitive and literal split proof ancestry
+PASS five foundational definitions and all earned role connections
+PASS independent mathematical witness audit
+AUDIT {"finite_path_proofs": 25, "relation_slot": 8, "relation_tangent": 22, "relation_difference": 7, "relation_addition": 17, "relation_repeat": 10, "relation_group": 3, "literal_merger_proofs": 9, "literal_splitter_proofs": 1, "constructor_transition_proofs": 36} {"slot": 8, "tangent": 22, "difference": 7, "addition": 17, "repeat": 10, "group": 3}
+PASS deterministic replay of all ordinary records
+FINAL 86159 roles 275 ready contexts 0 mergers 9
+EIE-foundation-v0.6-stage64-witnessed-operands | archive format: EIE-foundation-v0.6-stage31-return

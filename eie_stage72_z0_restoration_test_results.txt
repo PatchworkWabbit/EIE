@@ -1,0 +1,53 @@
+PASS historical Stage 71 structural prefix (8 units)
+SLICE 8 8602 paths 7 live offers 0 exact offers 1
+SLICE 16 32621 paths 10 live offers 0 exact offers 6
+SLICE 24 59324 paths 14 live offers 5 exact offers 8
+SLICE 32 123493 paths 24 live offers 16 exact offers 18
+PASS all five Z0 definitions and all earned roles retained
+CORE I {'role': 179, 'earned_witness': 4, 'constructor_link': 188, 'witness_link': 179, 'status': 'connected'}
+CORE S {'role': 313, 'earned_witness': 303, 'constructor_link': 313, 'witness_link': 313, 'status': 'connected'}
+CORE full_turn {'role': 23, 'earned_witness': 22, 'constructor_link': 23, 'witness_link': 23, 'status': 'connected'}
+CORE split {'role': 13, 'earned_witness': 12, 'constructor_link': 13, 'witness_link': 13, 'status': 'connected'}
+CORE merge {'role': 15, 'earned_witness': 14, 'constructor_link': 15, 'witness_link': 15, 'status': 'connected'}
+PASS both original live and generic exact witness routes occur naturally
+LIVE {'trial': 34211, 'import': 34153, 'owner': 274, 'path': 5, 'recipe': 'I', 'orientation': 'i0', 'role': 'S', 'primitive_uses': [], 'split_uses': [], 'reductions': [34228]}
+LIVE {'trial': 35485, 'import': 34153, 'owner': 274, 'path': 1682, 'recipe': 'IS', 'orientation': 'i0', 'role': 'I', 'primitive_uses': [], 'split_uses': [], 'reductions': [59647]}
+LIVE {'trial': 36713, 'import': 34153, 'owner': 274, 'path': 1682, 'recipe': 'IS', 'orientation': 'i0', 'role': 'split', 'primitive_uses': [], 'split_uses': [69493], 'reductions': [69520]}
+LIVE {'trial': 37751, 'import': 35424, 'owner': 274, 'path': 9, 'recipe': 'II', 'orientation': '-0', 'role': 'split', 'primitive_uses': [], 'split_uses': [], 'reductions': [37772]}
+LIVE {'trial': 38706, 'import': 35424, 'owner': 274, 'path': 9, 'recipe': 'II', 'orientation': '-0', 'role': 'S', 'primitive_uses': [], 'split_uses': [], 'reductions': [38723]}
+LIVE {'trial': 59532, 'import': 35424, 'owner': 274, 'path': 10959, 'recipe': 'IIS', 'orientation': '-0', 'role': 'I', 'primitive_uses': [], 'split_uses': [], 'reductions': [65569]}
+LIVE {'trial': 60764, 'import': 35424, 'owner': 274, 'path': 10959, 'recipe': 'IIS', 'orientation': '-0', 'role': 'split', 'primitive_uses': [], 'split_uses': [], 'reductions': []}
+LIVE {'trial': 61915, 'import': 35424, 'owner': 274, 'path': 10959, 'recipe': 'IIS', 'orientation': '-0', 'role': 'S', 'primitive_uses': [], 'split_uses': [], 'reductions': [67884]}
+LIVE {'trial': 63163, 'import': 36659, 'owner': 32640, 'path': 18, 'recipe': 'III', 'orientation': '-i0', 'role': 'split', 'primitive_uses': [], 'split_uses': [], 'reductions': []}
+LIVE {'trial': 64310, 'import': 36659, 'owner': 32640, 'path': 18, 'recipe': 'III', 'orientation': '-i0', 'role': 'S', 'primitive_uses': [], 'split_uses': [], 'reductions': [64327]}
+LIVE {'trial': 65454, 'import': 36659, 'owner': 32640, 'path': 14506, 'recipe': 'IIIS', 'orientation': '-i0', 'role': 'I', 'primitive_uses': [], 'split_uses': [], 'reductions': []}
+LIVE {'trial': 66701, 'import': 36659, 'owner': 32640, 'path': 14506, 'recipe': 'IIIS', 'orientation': '-i0', 'role': 'split', 'primitive_uses': [], 'split_uses': [], 'reductions': []}
+LIVE {'trial': 68012, 'import': 36659, 'owner': 32640, 'path': 14506, 'recipe': 'IIIS', 'orientation': '-i0', 'role': 'S', 'primitive_uses': [], 'split_uses': [], 'reductions': []}
+LIVE {'trial': 73083, 'import': 73040, 'owner': 32640, 'path': 39487, 'recipe': 'SS', 'orientation': '0+', 'role': 'I', 'primitive_uses': [], 'split_uses': [], 'reductions': []}
+LIVE {'trial': 74014, 'import': 73040, 'owner': 32640, 'path': 39487, 'recipe': 'SS', 'orientation': '0+', 'role': 'split', 'primitive_uses': [], 'split_uses': [], 'reductions': []}
+LIVE {'trial': 74831, 'import': 73040, 'owner': 32640, 'path': 39487, 'recipe': 'SS', 'orientation': '0+', 'role': 'S', 'primitive_uses': [], 'split_uses': [], 'reductions': []}
+PASS restored route produces actual live primitive or splitter execution
+EXACT 405 5 179 [1] [5]
+EXACT 8723 9 179 [5] [9]
+EXACT 9919 18 179 [9] [18]
+EXACT 11117 22 179 [18] [22]
+EXACT 12353 304 313 [1] [304]
+EXACT 13438 449 15 [5, 5] [9]
+EXACT 32951 423 366 [406] [5]
+EXACT 34238 473 366 [364] [9]
+EXACT 65475 1125 924 [9, 18] [17]
+EXACT 66722 1126 924 [18, 22] [21]
+EXACT 68031 1133 939 [311] [311]
+EXACT 69449 1134 939 [310] [310]
+EXACT 70456 1135 939 [179] [179]
+EXACT 71306 1136 939 [734] [734]
+EXACT 72264 1137 939 [736] [736]
+EXACT 73102 1138 939 [737] [737]
+EXACT 74033 1139 939 [738] [738]
+EXACT 74850 1140 939 [739] [739]
+PASS generic non-core reuse survives restoration
+AUDIT {'finite_path_proofs': 24, 'relation_slot': 8, 'relation_tangent': 21, 'relation_difference': 7, 'relation_addition': 17, 'relation_repeat': 10, 'relation_group': 3, 'literal_merger_proofs': 7, 'literal_splitter_proofs': 2, 'constructor_transition_proofs': 29}
+PASS independent mathematical proof audit
+PASS full deterministic replay of both routes
+PASS renamed build identity
+FINAL 123493 roles 338 paths 24 live 16 exact 18
